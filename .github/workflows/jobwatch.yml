@@ -1,0 +1,60 @@
+# Put this file at:  .github/workflows/jobwatch.yml
+# Runs jobwatch.py every 10 minutes, opens a GitHub Issue when there are new
+# jobs, and (optionally) pushes to your phone through ntfy.sh.
+
+name: jobwatch
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"    # every 10 minutes (GitHub's lowest sensible setting)
+  workflow_dispatch:           # lets you press "Run workflow" by hand
+
+# If a run is still going when the next one starts, wait instead of overlapping.
+concurrency:
+  group: jobwatch
+  cancel-in-progress: false
+
+permissions:
+  contents: write              # to save seen.json
+  issues: write                # to open the issue
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run jobwatch
+        env:
+          ADZUNA_ID: ${{ secrets.ADZUNA_ID }}
+          ADZUNA_KEY: ${{ secrets.ADZUNA_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python jobwatch.py | tee out.txt
+
+      # Only on PRIVATE repos. On a public repo an Issue would show your job
+      # search to everyone, so use the ntfy phone push there instead.
+      - name: Open an issue if there are new jobs
+        if: ${{ github.event.repository.private }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "new matching jobs" out.txt; then
+            gh issue create \
+              --title "New jobs $(date -u +'%b %d %H:%M UTC')" \
+              --body-file out.txt
+          fi
+
+      - name: Save the notebook (only if it changed)
+        run: |
+          git config user.name "jobwatch"
+          git config user.email "jobwatch@users.noreply.github.com"
+          git add seen.json
+          git diff --cached --quiet || (git commit -m "update seen" && git push)
