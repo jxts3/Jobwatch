@@ -57,20 +57,27 @@ jobs:
               --body-file out.txt
           fi
 
-      - name: Save the notebook (only if it changed)
+      - name: Save the notebook and job list (only if changed)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp seen.json /tmp/seen.json
+          cp README.md /tmp/README.md
           git fetch origin main
           git reset --hard origin/main
           cp /tmp/seen.json seen.json
-          git add seen.json
-          git diff --cached --quiet || (git commit -m "update seen" && git push origin HEAD:main)
+          cp /tmp/README.md README.md
+          git add seen.json README.md
+          git diff --cached --quiet || (git commit -m "update job list" && git push origin HEAD:main)
 
       # Publish docs/index.html as your job board page.
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Publish the job board
+        id: deployment
+        uses: actions/deploy-pages@v4
         with:
           path: docs
       - name: Publish the job board
