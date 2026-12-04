@@ -1,6 +1,6 @@
 # Put this file at:  .github/workflows/jobwatch.yml
 # Runs jobwatch.py every 10 minutes, opens a GitHub Issue when there are new
-# jobs, and (optionally) pushes to your phone through ntfy.sh.
+# jobs, pushes to your phone through ntfy.sh, and publishes a job board page.
 
 name: jobwatch
 
@@ -17,11 +17,16 @@ concurrency:
 permissions:
   contents: write              # to save seen.json
   issues: write                # to open the issue
+  pages: write                 # to publish the job board page
+  id-token: write              # needed by the Pages deploy step
 
 jobs:
   watch:
     runs-on: ubuntu-latest
     timeout-minutes: 8
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -62,8 +67,12 @@ jobs:
           cp /tmp/seen.json seen.json
           git add seen.json
           git diff --cached --quiet || (git commit -m "update seen" && git push origin HEAD:main)
-          git fetch origin main
-          git reset --hard origin/main
-          cp /tmp/seen.json seen.json
-          git add seen.json
-          git diff --cached --quiet || (git commit -m "update seen" && git push origin HEAD:main)
+
+      # Publish docs/index.html as your job board page.
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Publish the job board
+        id: deployment
+        uses: actions/deploy-pages@v4
