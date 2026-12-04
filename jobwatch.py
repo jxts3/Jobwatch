@@ -42,7 +42,8 @@ import requests
 ALERTS = {
     "Data/analytics interns": (
         '(intern OR internship OR "co-op") AND '
-        '(data OR analytics OR analyst OR "machine learning" OR "business intelligence" OR BI) '
+        '(data OR analytics OR "data analyst" OR "business analyst" OR "financial analyst" '
+        'OR "machine learning" OR "business intelligence" OR BI OR AI OR quantitative) '
         'NOT (senior OR staff OR principal OR director OR phd OR mba OR master)'
     ),
     "Software interns": (
@@ -51,8 +52,9 @@ ALERTS = {
     ),
     "New grad data/software": (
         '("new grad" OR "university graduate" OR "early career" OR "entry level" '
-        'OR "associate" OR "engineer I" OR "analyst I") AND '
-        '(data OR analytics OR analyst OR software OR "machine learning") '
+        'OR "engineer I" OR "analyst I" OR "developer I") AND '
+        '(data OR analytics OR "data analyst" OR "business analyst" OR "financial analyst" '
+        'OR software OR "machine learning" OR "business intelligence" OR AI) '
         'NOT (senior OR staff OR principal OR director OR manager OR phd OR mba)'
     ),
 }
@@ -195,8 +197,14 @@ class Parser:
 def evaluate(node, text):
     kind = node[0]
     if kind == "term":
-        # start-of-word match, so "intern" finds "internship"
-        return re.search(r"\b" + re.escape(node[1]), text) is not None
+        # Start-of-word match, so "intern" finds "internship".
+        # If the LAST word is 3 letters or fewer (BI, AI, I) it must be a
+        # whole word, so "BI" does not match "Biologics".
+        term = node[1]
+        pattern = r"\b" + re.escape(term)
+        if len(term.split()[-1]) <= 3:
+            pattern += r"\b"
+        return re.search(pattern, text) is not None
     if kind == "not":
         return not evaluate(node[1], text)
     if kind == "and":
