@@ -486,6 +486,128 @@ def push_phone(new_jobs):
         print(f"WARNING: phone push failed ({e})", file=sys.stderr)
 
 
+# ======================================================================
+# 7. THE JOB BOARD PAGE  (docs/index.html)
+# ======================================================================
+# Every run writes a small web page listing every match from the last
+# 24 hours with its Apply link. GitHub Pages publishes it at
+# https://YOURNAME.github.io/REPONAME/  , so you can bookmark it on your phone.
+# The page is plain HTML plus a little JavaScript. The data sits inside it
+# as JSON and the browser draws the table, so ages stay correct even if the
+# page was built a few minutes ago.
+
+PAGE_DIR = Path("docs")
+
+PAGE_TEMPLATE = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="300">
+<title>My Job Board</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: system-ui, sans-serif; background:#0b0f14; color:#e6edf3;
+         margin:0; padding:16px; max-width:1000px; margin-inline:auto; }
+  h1 { font-size:1.3rem; margin:0 0 4px; }
+  .sub { color:#8b98a5; font-size:.85rem; margin-bottom:12px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  input, select, button { background:#151b23; color:#e6edf3; border:1px solid #2d3743;
+         border-radius:8px; padding:8px 10px; font-size:.95rem; }
+  input { flex:1; min-width:180px; }
+  .job { display:grid; grid-template-columns: 1fr auto; gap:6px 12px; padding:12px;
+         border:1px solid #232c36; border-radius:10px; margin-bottom:8px; background:#10161d; }
+  .job.done { opacity:.45; }
+  .co { font-weight:700; }
+  .ti { color:#c9d4df; }
+  .meta { color:#8b98a5; font-size:.82rem; grid-column:1 / -1; }
+  .age { font-weight:700; }
+  .hot { color:#ff7b72; } .warm { color:#e3b341; } .cool { color:#56d364; }
+  .new { background:#1f6feb; color:#fff; border-radius:6px; padding:1px 6px;
+         font-size:.7rem; margin-left:6px; }
+  a.apply { background:#238636; color:#fff; text-decoration:none; padding:8px 14px;
+            border-radius:8px; font-weight:700; align-self:center; }
+  .empty { color:#8b98a5; padding:30px; text-align:center; }
+</style></head><body>
+<h1>My Job Board</h1>
+<div class="sub" id="sub"></div>
+<div class="bar">
+  <input id="q" placeholder="Search company, title, or place">
+  <select id="kind"><option value="">All alerts</option></select>
+  <label style="align-self:center"><input type="checkbox" id="hide" style="min-width:0"> hide applied</label>
+</div>
+<div id="list"></div>
+<script>
+const JOBS = __DATA__;
+const BUILT = __BUILT__;
+const done = new Set(JSON.parse(localStorage.getItem("applied") || "[]"));
+const $ = id => document.getElementById(id);
+
+[...new Set(JOBS.flatMap(j => j.a))].sort().forEach(a => {
+  const o = document.createElement("option"); o.value = a; o.textContent = a; $("kind").appendChild(o);
+});
+
+function age(ms) {
+  if (!ms) return {text: "date unknown", cls: ""};
+  const h = (Date.now() - ms) / 3600000;
+  const text = h < 1 ? Math.max(1, Math.round(h * 60)) + " min ago" : Math.round(h) + "h ago";
+  return {text, cls: h < 6 ? "cool" : h < 16 ? "warm" : "hot"};
+}
+
+function draw() {
+  const q = $("q").value.toLowerCase(), kind = $("kind").value, hide = $("hide").checked;
+  const list = $("list"); list.textContent = "";
+  let shown = 0;
+  JOBS.forEach(j => {
+    const text = (j.c + " " + j.t + " " + j.l).toLowerCase();
+    if (q && !text.includes(q)) return;
+    if (kind && !j.a.includes(kind)) return;
+    if (hide && done.has(j.k)) return;
+    shown++;
+    const row = document.createElement("div");
+    row.className = "job" + (done.has(j.k) ? " done" : "");
+    const left = document.createElement("div");
+    const co = document.createElement("span"); co.className = "co"; co.textContent = j.c;
+    const ti = document.createElement("div"); ti.className = "ti"; ti.textContent = j.t;
+    left.append(co);
+    if (j.n) { const n = document.createElement("span"); n.className = "new"; n.textContent = "NEW"; left.append(n); }
+    left.append(ti);
+    const ap = document.createElement("a");
+    ap.className = "apply"; ap.href = j.u; ap.target = "_blank"; ap.rel = "noopener noreferrer"; ap.textContent = "Apply";
+    const meta = document.createElement("div"); meta.className = "meta";
+    const a = age(j.p);
+    const ageEl = document.createElement("span"); ageEl.className = "age " + a.cls; ageEl.textContent = a.text;
+    meta.append(ageEl, " | " + (j.l || "location not listed") + " | " + j.a.join(", ") + " | ");
+    const btn = document.createElement("a"); btn.href = "#"; btn.style.color = "#8b98a5";
+    btn.textContent = done.has(j.k) ? "undo applied" : "mark applied";
+    btn.onclick = e => { e.preventDefault(); done.has(j.k) ? done.delete(j.k) : done.add(j.k);
+      localStorage.setItem("applied", JSON.stringify([...done])); draw(); };
+    meta.append(btn);
+    row.append(left, ap, meta); list.append(row);
+  });
+  if (!shown) { const e = document.createElement("div"); e.className = "empty"; e.textContent = "Nothing matches right now."; list.append(e); }
+  $("sub").textContent = shown + " of " + JOBS.length + " matches from the last " + __HOURS__ + " hours. Page built " + new Date(BUILT).toLocaleTimeString() + ".";
+}
+["q", "kind", "hide"].forEach(id => $(id).addEventListener("input", draw));
+draw();
+</script></body></html>
+"""
+
+
+def write_page(jobs, new_keys):
+    """Write docs/index.html with every fresh match."""
+    data = [{
+        "k": j["key"], "c": j["company"], "t": j["title"], "l": j["location"],
+        "p": int(j["posted"] * 1000) if j["posted"] else None,
+        "a": j["alerts"], "u": j["url"], "n": j["key"] in new_keys,
+    } for j in jobs]
+    data.sort(key=lambda d: d["p"] or 0, reverse=True)
+    blob = json.dumps(data).replace("</", "<\\/")   # keeps the script tag safe
+    html = (PAGE_TEMPLATE.replace("__DATA__", blob)
+            .replace("__BUILT__", str(int(time.time() * 1000)))
+            .replace("__HOURS__", str(MAX_AGE_HOURS)))
+    PAGE_DIR.mkdir(exist_ok=True)
+    (PAGE_DIR / "index.html").write_text(html, encoding="utf-8")
+
+
 def main():
     started = time.time()
     boards = all_boards()
@@ -536,6 +658,13 @@ def main():
                 or (j["posted"] is None and SHOW_UNDATED)]
 
     new_jobs.sort(key=lambda j: j["posted"] or 0, reverse=True)
+
+    # Job board page: everything fresh, not only the new ones.
+    fresh = [j for j in matched
+             if (j["posted"] and j["posted"] >= cutoff)
+             or (j["posted"] is None and SHOW_UNDATED)]
+    write_page(fresh, {j["key"] for j in new_jobs})
+
     seen.update(j["key"] for j in matched)
     SEEN_FILE.write_text(json.dumps(sorted(seen)))
 
