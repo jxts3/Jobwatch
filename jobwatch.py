@@ -471,6 +471,72 @@ def load_seen():
     return set(json.loads(SEEN_FILE.read_text())) if SEEN_FILE.exists() else None
 
 
+# ======================================================================
+# 8. THE README TABLE  (README.md, the repo home page)
+# ======================================================================
+# GitHub shows README.md on the front page of your repo. The script rewrites
+# it each run with a table of fresh matches, the same idea as the Simplify
+# repo. Times are fixed clock times, not "3h ago", so the file only changes
+# when the job list changes and your repo history stays clean.
+
+README_MAX_ROWS = 150
+
+
+def md_clean(text):
+    """Make text safe inside a markdown table cell."""
+    return (text or "").replace("|", "/").replace("[", "(").replace("]", ")").replace("\n", " ").strip()
+
+
+def md_link(url):
+    """Parentheses and spaces break markdown links, so encode them."""
+    return (url or "").replace(" ", "%20").replace("(", "%28").replace(")", "%29")
+
+
+def write_readme(jobs, new_keys):
+    try:
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("America/New_York")
+    except Exception:
+        tz = None
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    page = ""
+    if "/" in repo:
+        owner, name = repo.split("/", 1)
+        page = f"https://{owner}.github.io/{name}/"
+
+    rows = sorted(jobs, key=lambda j: j["posted"] or 0, reverse=True)[:README_MAX_ROWS]
+    lines = [
+        "# Jobwatch",
+        "",
+        "My private job board. A script checks for new internships and new grad roles about "
+        "every 10 minutes and lists what matches my alerts from the last "
+        f"{MAX_AGE_HOURS} hours, newest first.",
+        "",
+    ]
+    if page:
+        lines += [f"**Live board with search and filters: {page}**", ""]
+    lines += [
+        f"**{len(rows)} open matches** (times are Eastern). A New tag means it appeared in the latest check.",
+        "",
+        "| Company | Role | Location | Posted | Apply |",
+        "| --- | --- | --- | --- | --- |",
+    ]
+    for j in rows:
+        if j["posted"]:
+            when = datetime.fromtimestamp(j["posted"], tz).strftime("%b %d, %I:%M %p").replace(" 0", " ")
+        else:
+            when = "date unknown"
+        tag = " 🆕" if j["key"] in new_keys else ""
+        lines.append(
+            f"| {md_clean(j['company'])}{tag} | {md_clean(j['title'])} | "
+            f"{md_clean(j['location'])} | {when} | [Apply]({md_link(j['url'])}) |"
+        )
+    if not rows:
+        lines.append("| No matches right now | | | | |")
+    lines += ["", "Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.", ""]
+    Path("README.md").write_text("\n".join(lines), encoding="utf-8")
+
+
 def push_phone(new_jobs):
     """Send a quick push to your phone through ntfy.sh (optional)."""
     if not NTFY_TOPIC:
@@ -663,7 +729,9 @@ def main():
     fresh = [j for j in matched
              if (j["posted"] and j["posted"] >= cutoff)
              or (j["posted"] is None and SHOW_UNDATED)]
-    write_page(fresh, {j["key"] for j in new_jobs})
+    new_keys = {j["key"] for j in new_jobs}
+    write_page(fresh, new_keys)
+    write_readme(fresh, new_keys)
 
     seen.update(j["key"] for j in matched)
     SEEN_FILE.write_text(json.dumps(sorted(seen)))
@@ -686,6 +754,10 @@ def main():
         print(f"  {j['url']}\n")
     if len(new_jobs) > MAX_RESULTS_PER_RUN:
         print(f"...and {len(new_jobs) - MAX_RESULTS_PER_RUN} more.")
+
+
+if __name__ == "__main__":
+    main()
 
 
 if __name__ == "__main__":
