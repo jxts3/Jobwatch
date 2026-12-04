@@ -54,7 +54,11 @@ jobs:
 
       - name: Save the notebook (only if it changed)
         run: |
-          git config user.name "jobwatch"
-          git config user.email "jobwatch@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp seen.json /tmp/seen.json
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/seen.json seen.json
           git add seen.json
-          git diff --cached --quiet || (git commit -m "update seen" && git push)
+          git diff --cached --quiet || (git commit -m "update seen" && git push origin HEAD:main)
