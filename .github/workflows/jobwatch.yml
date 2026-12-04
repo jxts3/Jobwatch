@@ -62,3 +62,8 @@ jobs:
           cp /tmp/seen.json seen.json
           git add seen.json
           git diff --cached --quiet || (git commit -m "update seen" && git push origin HEAD:main)
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/seen.json seen.json
+          git add seen.json
+          git diff --cached --quiet || (git commit -m "update seen" && git push origin HEAD:main)
