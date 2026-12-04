@@ -78,8 +78,3 @@ jobs:
       - name: Publish the job board
         id: deployment
         uses: actions/deploy-pages@v4
-        with:
-          path: docs
-      - name: Publish the job board
-        id: deployment
-        uses: actions/deploy-pages@v4
