@@ -84,20 +84,16 @@ HEADERS = {"User-Agent": "Mozilla/5.0 personal-jobwatch/2.0"}
 # by opening the company's careers page and looking at the apply link.
 
 # boards.greenhouse.io/NAME
-GREENHOUSE = ["databricks", "stripe", "airbnb"]
+GREENHOUSE = []   # add names here later if you want direct company feeds
 # jobs.lever.co/NAME
-LEVER = ["palantir"]
+LEVER = []
 # jobs.ashbyhq.com/NAME
-ASHBY = ["ramp", "notion"]
+ASHBY = []
 # jobs.smartrecruiters.com/NAME  (case sensitive)
-SMARTRECRUITERS = ["Visa"]
+SMARTRECRUITERS = []
 # Workday: from a link like https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
 # the three parts are (tenant, server, site) = ("nvidia", "wd5", "NVIDIAExternalCareerSite")
-WORKDAY = [
-    ("nvidia", "wd5", "NVIDIAExternalCareerSite"),
-    ("salesforce", "wd12", "External_Career_Site"),
-    ("adobe", "wd5", "external_experienced"),
-]
+WORKDAY = []
 WORKDAY_SEARCH_TEXT = "intern"       # Workday searches for this word first
 WORKDAY_PAGES = 3                    # 20 jobs per page
 
@@ -114,7 +110,7 @@ ADZUNA_MAX_DAYS_OLD = 2
 # point at Greenhouse, Lever, Ashby, Workday and SmartRecruiters boards, so
 # every company Simplify has ever listed gets watched directly, which is
 # faster than waiting for Simplify to add the new posting.
-AUTO_DISCOVER = True
+AUTO_DISCOVER = False
 AUTO_WORKDAY = True       # Workday is the biggest group and the most likely to block you
 WORKERS = 16              # how many boards are read at the same time
 
