@@ -4,10 +4,11 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**19 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**16 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Seven Research | Machine Learning Engineer Intern | NYC | Dec 5, 5:50 AM | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
 | TerraPower | Operations Technical Data Intern | Everett, WA | Dec 4, 8:57 PM | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | Starfish Space | Software Engineer Intern | Tukwila, WA | Dec 4, 7:00 PM | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
 | Lazard | Data Governance Intern | NYC | Dec 4, 6:41 PM | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
@@ -23,9 +24,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | Tactile Medical | Data Analytics Intern - Enablement | Minneapolis, MN | Dec 4, 4:15 PM | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
 | Xometry | Marketing Analytics Intern | Lexington, KY; North Bethesda, MD | Dec 4, 3:27 PM | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | Affirm | Software Engineer 1 - Backend | Remote in USA | Dec 4, 2:22 PM | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| Mead & Hunt | Junior Automation & AI Solutions Developer | Milwaukee, WI | Dec 4, 1:51 PM | [Apply](https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us) |
-| Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | Dec 4, 10:33 AM | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
-| Chick-fil-A | Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA | Dec 4, 10:26 AM | [Apply](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) |
-| SimVentions | Software Developer 1 | Dahlgren, VA | Dec 4, 8:51 AM | [Apply](https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
