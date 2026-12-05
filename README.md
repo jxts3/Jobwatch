@@ -4,10 +4,12 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**21 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**19 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| TerraPower | Operations Technical Data Intern | Everett, WA | Dec 4, 8:57 PM | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
+| Starfish Space | Software Engineer Intern | Tukwila, WA | Dec 4, 7:00 PM | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
 | Lazard | Data Governance Intern | NYC | Dec 4, 6:41 PM | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 | Global Lending Services | Data Developer | Greenville, SC | Dec 4, 6:26 PM | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |
 | McKinstry | AI Software Development Intern | Seattle, WA | Dec 4, 6:24 PM | [Apply](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) |
@@ -25,9 +27,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | Dec 4, 10:33 AM | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA | Dec 4, 10:26 AM | [Apply](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) |
 | SimVentions | Software Developer 1 | Dahlgren, VA | Dec 4, 8:51 AM | [Apply](https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us) |
-| H-E-B | Software Engineer 1 | Austin, TX; San Antonio, TX | Dec 4, 1:00 AM | [Apply](https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false) |
-| Visa | Software Engineer - Oracle ERP - Junior level | Austin, TX | Dec 3, 10:02 PM | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W) |
-| AbbVie | Associate Data Engineer 1 | Mettawa, IL | Dec 3, 9:58 PM | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239256) |
-| Tesla | Software Engineer Intern - Robotaxi | Austin, TX | Dec 3, 9:26 PM | [Apply](https://www.tesla.com/careers/search/job/291830) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
