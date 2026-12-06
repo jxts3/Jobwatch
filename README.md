@@ -4,10 +4,10 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**1 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**0 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
-| Seven Research | Machine Learning Engineer Intern | NYC | Dec 5, 5:50 AM | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
+| No matches right now | | | | |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
