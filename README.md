@@ -4,10 +4,31 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**26 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**30 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Apple | AI and Machine Learning Resident - Siri Speech | Cupertino, CA | Dec 16, 9:51 PM | [Apply](https://jobs.apple.com/en-us/details/200700430) |
+| Apple | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | Dec 16, 9:51 PM | [Apply](https://jobs.apple.com/en-us/details/200700397) |
+| Tesla | Embedded Software Engineer Intern - Silicon Development | Palo Alto, CA | Dec 16, 9:08 PM | [Apply](https://www.tesla.com/careers/search/job/289496) |
+| Tesla | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | Dec 16, 9:07 PM | [Apply](https://www.tesla.com/careers/search/job/293239) |
+| Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | Dec 16, 9:07 PM | [Apply](https://www.tesla.com/careers/search/job/293242) |
+| University of Phoenix | Data Engineer Intern | Remote in USA | Dec 16, 7:03 PM | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
+| WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | Dec 16, 7:02 PM | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
+| Handshake | Software Engineer Intern | SF | Dec 16, 7:00 PM | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true) |
+| Multiply Labs | Software Engineer - Planning | SF | Dec 16, 6:59 PM | [Apply](https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply) |
+| SDI Presence | Junior Data Engineer | United States | Dec 16, 6:45 PM | [Apply](https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false) |
+| Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX | Dec 16, 6:41 PM | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
+| Disco | Junior AI Product Engineer | NYC | Dec 16, 6:38 PM | [Apply](https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288) |
+| Figure | Embedded Software Engineer Intern | San Jose, CA | Dec 16, 6:36 PM | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
+| Port Authority NY NJ | Summer Intern - Data Analytics & Business Intelligence | NYC | Dec 16, 6:27 PM | [Apply](https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false) |
+| Red Hawk Technologies | AI Engineer Entry Level | Remote in USA | Dec 16, 6:21 PM | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
+| Smartsheet | Software Engineer Intern - Create, Onboarding & Learning Team | Bellevue, WA | Dec 16, 6:15 PM | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) |
+| McDonald's | Software Engineer 1 | Chicago, IL | Dec 16, 6:08 PM | [Apply](https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors) |
+| Schneider Electric | Software Engineer Intern | Irvine, CA | Dec 16, 4:24 PM | [Apply](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) |
+| Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | Dec 16, 4:16 PM | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
+| Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Harrison, NJ | Dec 16, 4:16 PM | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
+| TerraPower | AI Developer Intern | Bellevue, WA | Dec 16, 3:28 PM | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | Barracuda Networks | Data Engineer Intern | Campbell, CA | Dec 16, 2:57 PM | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) |
 | Microsoft | Software Engineer Security | Redmond, WA | Dec 16, 2:43 PM | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
 | Port Authority NY NJ | Summer Intern - Data Analytics & Digital Products | NYC | Dec 16, 2:39 PM | [Apply](https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false) |
@@ -17,22 +38,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | The Wonderful Company | Corporate Social Responsibility Intern - Health and Wellness Data and Analytics | Shafter, CA; LA | Dec 16, 1:26 PM | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518) |
 | CareSource | AI Healthcare Operations Intern | Remote in USA | Dec 16, 10:54 AM | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | Cencora | IT Software Development Intern | Conshohocken, PA | Dec 16, 10:29 AM | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
-| Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | Dec 15, 8:23 PM | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
-| WPS Health Solutions | Data Analyst Intern | Madison, WI | Dec 15, 7:01 PM | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
-| Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | Dec 15, 7:00 PM | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
-| Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Dec 15, 7:00 PM | [Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) |
-| T-Mobile | AI Engineering Intern | Overland Park, KS | Dec 15, 7:00 PM | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419) |
-| Nightwing Intelligence Solutions | Software Developer Intern/Co-op | Huntsville, AL | Dec 15, 7:00 PM | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
-| CrowdStrike | Marketing and Analytics Launch Intern | Redmond, WA; Sunnyvale, CA | Dec 15, 7:00 PM | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600) |
-| Analytical Mechanics Associates | Data Analyst | Indiana | Dec 15, 7:00 PM | [Apply](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886) |
-| Trimble | AI Agentic Software Engineer | Westminster, CO | Dec 15, 7:00 PM | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
-| RTX | Embedded Software Engineer | Cedar Rapids, IA | Dec 15, 7:00 PM | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
-| Clemson University | Business Intelligence Analyst | Clemson, SC | Dec 15, 7:00 PM | [Apply](https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Business-Intelligence-Analyst_JR-11208) |
-| Empire State Realty Trust | AI Intern | NYC | Dec 15, 6:57 PM | [Apply](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) |
-| ManTech | Associate Software Engineer | Fort Meade, MD | Dec 15, 6:29 PM | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67589) |
-| Roblox | Software Engineer – Early Career | San Mateo, CA | Dec 15, 6:19 PM | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
-| Roblox | Frontend Software Engineer – Early Career | San Mateo, CA | Dec 15, 6:19 PM | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
-| Roblox | Machine Learning Engineer – Early Career | San Mateo, CA | Dec 15, 6:18 PM | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
-| Ralliant | AI Product Quality & Innovation Intern | Beaverton, OR | Dec 15, 6:13 PM | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
