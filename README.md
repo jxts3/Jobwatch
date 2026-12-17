@@ -4,10 +4,11 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**30 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**31 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Equitable Holdings | Marketing Insights & Analytics Intern | NYC | Dec 16, 10:02 PM | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ) |
 | Apple | AI and Machine Learning Resident - Siri Speech | Cupertino, CA | Dec 16, 9:51 PM | [Apply](https://jobs.apple.com/en-us/details/200700430) |
 | Apple | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | Dec 16, 9:51 PM | [Apply](https://jobs.apple.com/en-us/details/200700397) |
 | Tesla | Embedded Software Engineer Intern - Silicon Development | Palo Alto, CA | Dec 16, 9:08 PM | [Apply](https://www.tesla.com/careers/search/job/289496) |
