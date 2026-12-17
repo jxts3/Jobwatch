@@ -4,10 +4,16 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**31 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**36 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Weekday AI | Generalist AI Trainer - Visual Evaluator | Remote in USA | Dec 17, 9:33 AM | [Apply](https://apply.workable.com/weekday-1/j/B479FCC76D/apply) |
+| Steelhead Technologies | Software Engineer | Calumet, MI | Dec 17, 6:23 AM | [Apply](https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed) |
+| Cyngyn | Software Engineer - Multiple Teams | Mountain View, CA | Dec 17, 6:22 AM | [Apply](https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a) |
+| NationsBenefits | Data Engineer 1 | Plantation, FL | Dec 17, 5:26 AM | [Apply](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
+| GreenLancer | Software Engineer Intern - Summer 2027 Internship | Detroit, MI | Dec 17, 5:21 AM | [Apply](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) |
+| WhiteMatter | AI Field Developer | Remote in USA | Dec 17, 5:16 AM | [Apply](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) |
 | Equitable Holdings | Marketing Insights & Analytics Intern | NYC | Dec 16, 10:02 PM | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ) |
 | Apple | AI and Machine Learning Resident - Siri Speech | Cupertino, CA | Dec 16, 9:51 PM | [Apply](https://jobs.apple.com/en-us/details/200700430) |
 | Apple | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | Dec 16, 9:51 PM | [Apply](https://jobs.apple.com/en-us/details/200700397) |
@@ -17,6 +23,7 @@ My private job board. A script checks for new internships and new grad roles abo
 | University of Phoenix | Data Engineer Intern | Remote in USA | Dec 16, 7:03 PM | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | Dec 16, 7:02 PM | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
 | Handshake | Software Engineer Intern | SF | Dec 16, 7:00 PM | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true) |
+| ABC Fitness | Data Conversion Analyst | Remote in USA | Dec 16, 7:00 PM | [Apply](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696) |
 | Multiply Labs | Software Engineer - Planning | SF | Dec 16, 6:59 PM | [Apply](https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply) |
 | SDI Presence | Junior Data Engineer | United States | Dec 16, 6:45 PM | [Apply](https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX | Dec 16, 6:41 PM | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
@@ -37,7 +44,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | Red Arch Solutions | Junior Cloud Software Engineer | Laurel, MD | Dec 16, 2:11 PM | [Apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
 | Tyler Technologies | Software Developer | Yarmouth, ME | Dec 16, 2:07 PM | [Apply](https://jobs.jobvite.com/tylertech/job/oSKaBfw7?nl=1&nl=1&fr=false) |
 | The Wonderful Company | Corporate Social Responsibility Intern - Health and Wellness Data and Analytics | Shafter, CA; LA | Dec 16, 1:26 PM | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518) |
-| CareSource | AI Healthcare Operations Intern | Remote in USA | Dec 16, 10:54 AM | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
-| Cencora | IT Software Development Intern | Conshohocken, PA | Dec 16, 10:29 AM | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
