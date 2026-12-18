@@ -4,10 +4,18 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**42 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**51 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Fortegra | Junior Data Analyst | Jacksonville, FL | Dec 18, 3:08 PM | [Apply](https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b) |
+| Corning | Software Engineer Intern | Fairport, NY | Dec 18, 3:02 PM | [Apply](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) |
+| Scotiabank | Associate AI Engineer | Dallas, TX | Dec 18, 2:54 PM | [Apply](https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors) |
+| Jack Henry | Software Engineer | Allen, TX; Louisville, KY; Birmingham, AL; Cedar Falls, IA; Charlotte, NC; Monett, MO; Springfield, MO; Overland Park, KS | Dec 18, 2:51 PM | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
+| Investure | Software Engineer Intern | Charlottesville, VA | Dec 18, 2:47 PM | [Apply](https://investure.bamboohr.com/careers/87/) |
+| WME Express | Vehicle Robotics Data Collection Operator | San Carlos, CA | Dec 18, 2:28 PM | [Apply](https://wmeexpress.applytojob.com/apply/fzKr1yQAwb/Vehicle-Data-Collection-Operator) |
+| Dell Technologies | Applied Data Scientist - User Insights | Austin, TX | Dec 18, 2:23 PM | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093) |
+| Anthropic | Associate Applied AI - Rotational Program | SF | Dec 18, 12:47 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
 | GM Financial | Software Engineer Intern | Irving, TX | Dec 18, 11:05 AM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
 | GM Financial | Data Engineer Intern | Fort Worth, TX | Dec 18, 11:05 AM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) |
 | Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA | Dec 18, 11:04 AM | [Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
@@ -16,6 +24,7 @@ My private job board. A script checks for new internships and new grad roles abo
 | Harwood International | AI & Business Solutions Analyst | Dallas, TX | Dec 18, 10:15 AM | [Apply](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e) |
 | Harvard University | Strategic Analytics Fellow | Cambridge, MA | Dec 18, 9:39 AM | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636) |
 | Infleqtion | Software Engineer Intern | Boulder, CO | Dec 18, 5:40 AM | [Apply](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply) |
+| Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL | Dec 18, 5:40 AM | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
 | Corsair | Software Engineer Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) |
 | Corsair | AI & Automation Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) |
 | Corsair | Software Engineer Intern: Web Platform | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) |
@@ -33,22 +42,22 @@ My private job board. A script checks for new internships and new grad roles abo
 | Northrop Grumman | Embedded Software Engineer Intern | Buffalo, NY | Dec 17, 7:00 PM | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) |
 | Northrop Grumman | Software Digital Engineering Intern | Buffalo, NY | Dec 17, 7:00 PM | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805) |
 | Boston Dynamics | Software Intern - Multiple Teams | Waltham, MA | Dec 17, 7:00 PM | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
+| Biogen | Real World Data Analytics Intern | Remote in USA | Dec 17, 7:00 PM | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
+| Elevance Health | Data Analytics Intern | Indianapolis, IN | Dec 17, 7:00 PM | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613) |
+| MillerKnoll | Product Data Intern | Holland, MI | Dec 17, 7:00 PM | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
+| MillerKnoll | AI Solutions Engineering Intern | Holland, MI | Dec 17, 7:00 PM | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
+| Kira Learning | AI Research Engineer Intern - Summer | SF; NYC | Dec 17, 7:00 PM | [Apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true) |
+| Galderma | Sales Capabilities Data Analyst Intern | Boston, MA | Dec 17, 7:00 PM | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
+| Learfield Amplify | Marketing Data & Analyst Intern | Irvine, CA | Dec 17, 7:00 PM | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
+| Boston Dynamics | Software Engineer Intern - Multiple Teams | Waltham, MA | Dec 17, 7:00 PM | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
+| Kontoor Brands | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Dec 17, 7:00 PM | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
 | Adaptive Security | Data Annotation Analyst | NYC | Dec 17, 7:00 PM | [Apply](https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480/application?embed=true) |
+| Rosendin | Pursuits Data Analyst | Pflugerville, TX; Sterling, VA; Anaheim, CA | Dec 17, 7:00 PM | [Apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621) |
+| Procter & Gamble | Data Engineer | Cincinnati, OH | Dec 17, 7:00 PM | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031) |
+| Johnson Controls | Nextgen Software Engineer | Milwaukee, WI; Westford, MA | Dec 17, 7:00 PM | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
+| Mastercard | Software Engineer 1 | O'Fallon, MO | Dec 17, 7:00 PM | [Apply](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725) |
 | RBC Bearings | Business Intelligence Analyst | Tucson, AZ | Dec 17, 6:41 PM | [Apply](https://recruiting.ultipro.com/rol1001rbcai/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=f0126fd9-1ce3-477d-af18-c4022f6bc475) |
 | Northwestern Medicine | Analytics Support Analyst | Chicago, IL | Dec 17, 5:03 PM | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167763459) |
 | Northwestern Medicine | Software Developer Associate | Chicago, IL | Dec 17, 4:48 PM | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) |
-| Schonfeld | Software Engineer Intern | Greenwich, CT | Dec 17, 3:42 PM | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) |
-| Schonfeld | Quantitative Research Intern | Greenwich, CT | Dec 17, 3:41 PM | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) |
-| Paccar | Software Development Intern | McKinney, TX | Dec 17, 2:57 PM | [Apply](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) |
-| Amazon | Software Development Engineer - SoC HAL | Cupertino, CA | Dec 17, 2:53 PM | [Apply](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
-| Honeywell Aerospace | Software Engineer 1 | Clearwater, FL | Dec 17, 2:44 PM | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131499) |
-| SpaceX | Software Engineer | Washington, DC | Dec 17, 2:43 PM | [Apply](https://boards.greenhouse.io/spacex/jobs/8980338002) |
-| UCSF | Research Data Analyst | SF | Dec 17, 2:43 PM | [Apply](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360) |
-| Evio | Associate AI Software Engineer | Remote in USA | Dec 17, 2:27 PM | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) |
-| EXL | Junior Software Developer | Remote in USA | Dec 17, 2:15 PM | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855) |
-| Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | Dec 17, 2:04 PM | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
-| Planet Labs | Radiometry Software Engineering Intern - Calibration & Validation | SF | Dec 17, 1:02 PM | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
-| Paccar | Data Analyst Intern | McKinney, TX | Dec 17, 12:16 PM | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
-| Micron Technology | AI Engineer New Grad | Boise, ID | Dec 17, 12:15 PM | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
