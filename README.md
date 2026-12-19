@@ -4,12 +4,14 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**42 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**40 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| JP Morgan Chase | Market Risk Time Series Analytics Analyst | Jersey City, NJ | Dec 19, 5:27 AM | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076) |
 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Dec 19, 5:13 AM | [Apply](https://www.tesla.com/careers/search/job/293527) |
 | Apple | Systems Software Engineer | San Diego, CA | Dec 18, 9:04 PM | [Apply](https://jobs.apple.com/en-us/details/200700499) |
+| General Dynamics Information Technology | AI Engineer Associate | Falls Church, VA | Dec 18, 7:00 PM | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
 | GM Financial | Software Development Engineer 1 - Multiple Teams | Irving, TX | Dec 18, 6:59 PM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498) |
 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) |
@@ -46,9 +48,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | GM Financial | Software Engineer Intern | Irving, TX | Dec 18, 11:05 AM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
 | GM Financial | Data Engineer Intern | Fort Worth, TX | Dec 18, 11:05 AM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) |
 | Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA | Dec 18, 11:04 AM | [Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
-| PODS | Marketing Analytics/Business Intelligence Intern | Clearwater, FL | Dec 18, 10:28 AM | [Apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) |
-| Continental Properties | Data Governance Intern | Menomonee Falls, WI | Dec 18, 10:15 AM | [Apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
-| Harwood International | AI & Business Solutions Analyst | Dallas, TX | Dec 18, 10:15 AM | [Apply](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e) |
-| Harvard University | Strategic Analytics Fellow | Cambridge, MA | Dec 18, 9:39 AM | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
