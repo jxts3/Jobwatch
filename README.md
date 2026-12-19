@@ -4,10 +4,12 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**53 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**51 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Apple | Systems Software Engineer | San Diego, CA | Dec 18, 9:04 PM | [Apply](https://jobs.apple.com/en-us/details/200700499) |
+| GM Financial | Software Development Engineer 1 - Multiple Teams | Irving, TX | Dec 18, 6:59 PM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498) |
 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) |
@@ -30,10 +32,12 @@ My private job board. A script checks for new internships and new grad roles abo
 | Tesla | Software Engineer Intern - Linux Update Systems | Palo Alto, CA | Dec 18, 6:11 PM | [Apply](https://www.tesla.com/careers/search/job/293388) |
 | Tesla | Software Integration Engineer Intern | Palo Alto, CA | Dec 18, 6:10 PM | [Apply](https://www.tesla.com/careers/search/job/292366) |
 | Evolve Technology | Front-End Software Engineer Intern | Waltham, MA | Dec 18, 5:32 PM | [Apply](https://apply.workable.com/evolv-technology/j/164E81E772/apply) |
+| Ambiq | MCU Software Security Intern | Austin, TX | Dec 18, 3:32 PM | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) |
 | Fortegra | Junior Data Analyst | Jacksonville, FL | Dec 18, 3:08 PM | [Apply](https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b) |
 | Corning | Software Engineer Intern | Fairport, NY | Dec 18, 3:02 PM | [Apply](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) |
 | Scotiabank | Associate AI Engineer | Dallas, TX | Dec 18, 2:54 PM | [Apply](https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors) |
 | Jack Henry | Software Engineer | Allen, TX; Louisville, KY; Birmingham, AL; Cedar Falls, IA; Charlotte, NC; Monett, MO; Springfield, MO; Overland Park, KS | Dec 18, 2:51 PM | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
+| Rubrik | Software Engineer Intern - Summer 2027 | Palo Alto, CA | Dec 18, 2:50 PM | [Apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
 | Investure | Software Engineer Intern | Charlottesville, VA | Dec 18, 2:47 PM | [Apply](https://investure.bamboohr.com/careers/87/) |
 | WME Express | Vehicle Robotics Data Collection Operator | San Carlos, CA | Dec 18, 2:28 PM | [Apply](https://wmeexpress.applytojob.com/apply/fzKr1yQAwb/Vehicle-Data-Collection-Operator) |
 | Dell Technologies | Applied Data Scientist - User Insights | Austin, TX | Dec 18, 2:23 PM | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093) |
@@ -55,11 +59,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | Corsair | HR Data Analytics Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | Corsair | AI Innovation Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
 | Corsair | E-commerce Data Analytics Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
-| Lux Aeterna | Software Engineer Intern - Ground & Operations | Denver, CO | Dec 17, 10:07 PM | [Apply](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) |
-| Corsair | Data Scientist Intern | Milpitas, CA | Dec 17, 9:42 PM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
-| Barracuda Networks | Marketing Data Intern | Campbell, CA | Dec 17, 9:42 PM | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false) |
-| Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | Dec 17, 9:38 PM | [Apply](https://www.tesla.com/careers/search/job/293227) |
-| Tesla | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | Dec 17, 9:38 PM | [Apply](https://www.tesla.com/careers/search/job/293401) |
-| Good Apple | Data Analyst | NYC | Dec 17, 9:04 PM | [Apply](https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
