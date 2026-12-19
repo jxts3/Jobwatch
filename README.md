@@ -4,7 +4,7 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**40 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**36 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
@@ -44,9 +44,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | Investure | Software Engineer Intern | Charlottesville, VA | Dec 18, 2:47 PM | [Apply](https://investure.bamboohr.com/careers/87/) |
 | WME Express | Vehicle Robotics Data Collection Operator | San Carlos, CA | Dec 18, 2:28 PM | [Apply](https://wmeexpress.applytojob.com/apply/fzKr1yQAwb/Vehicle-Data-Collection-Operator) |
 | Dell Technologies | Applied Data Scientist - User Insights | Austin, TX | Dec 18, 2:23 PM | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093) |
-| Anthropic | Associate Applied AI - Rotational Program | SF | Dec 18, 12:47 PM | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
-| GM Financial | Software Engineer Intern | Irving, TX | Dec 18, 11:05 AM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
-| GM Financial | Data Engineer Intern | Fort Worth, TX | Dec 18, 11:05 AM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) |
-| Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA | Dec 18, 11:04 AM | [Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
