@@ -4,10 +4,11 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**51 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**42 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Dec 19, 5:13 AM | [Apply](https://www.tesla.com/careers/search/job/293527) |
 | Apple | Systems Software Engineer | San Diego, CA | Dec 18, 9:04 PM | [Apply](https://jobs.apple.com/en-us/details/200700499) |
 | GM Financial | Software Development Engineer 1 - Multiple Teams | Irving, TX | Dec 18, 6:59 PM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498) |
 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
@@ -49,15 +50,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | Continental Properties | Data Governance Intern | Menomonee Falls, WI | Dec 18, 10:15 AM | [Apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
 | Harwood International | AI & Business Solutions Analyst | Dallas, TX | Dec 18, 10:15 AM | [Apply](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e) |
 | Harvard University | Strategic Analytics Fellow | Cambridge, MA | Dec 18, 9:39 AM | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636) |
-| Infleqtion | Software Engineer Intern | Boulder, CO | Dec 18, 5:40 AM | [Apply](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply) |
-| Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL | Dec 18, 5:40 AM | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
-| Corsair | Software Engineer Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) |
-| Corsair | AI & Automation Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) |
-| Corsair | Software Engineer Intern: Web Platform | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) |
-| Corsair | Software Engineering: Ecommerce Platform Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
-| Corsair | Systems Analytics Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) |
-| Corsair | HR Data Analytics Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
-| Corsair | AI Innovation Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
-| Corsair | E-commerce Data Analytics Intern | Milpitas, CA | Dec 18, 5:13 AM | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
