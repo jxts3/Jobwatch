@@ -4,11 +4,10 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**2 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**0 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
-| JP Morgan Chase | Market Risk Time Series Analytics Analyst | Jersey City, NJ | Dec 19, 5:27 AM | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076) |
-| Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Dec 19, 5:13 AM | [Apply](https://www.tesla.com/careers/search/job/293527) |
+| No matches right now | | | | |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
