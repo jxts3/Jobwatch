@@ -4,36 +4,12 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**27 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**3 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
 | JP Morgan Chase | Market Risk Time Series Analytics Analyst | Jersey City, NJ | Dec 19, 5:27 AM | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076) |
 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Dec 19, 5:13 AM | [Apply](https://www.tesla.com/careers/search/job/293527) |
 | Apple | Systems Software Engineer | San Diego, CA | Dec 18, 9:04 PM | [Apply](https://jobs.apple.com/en-us/details/200700499) |
-| General Dynamics Information Technology | AI Engineer Associate | Falls Church, VA | Dec 18, 7:00 PM | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
-| GM Financial | Software Development Engineer 1 - Multiple Teams | Irving, TX | Dec 18, 6:59 PM | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498) |
-| Amazon | Junior Software Development Engineer Intern | Tempe, AZ | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | NYC | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | Dec 18, 6:57 PM | [Apply](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | Dec 18, 6:56 PM | [Apply](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA; Bellevue, WA | Dec 18, 6:56 PM | [Apply](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington County, Arlington, VA; Herndon, VA | Dec 18, 6:56 PM | [Apply](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) |
-| SteerBridge | Junior Software Engineer | Vienna, VA | Dec 18, 6:54 PM | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply) |
-| Amazon | Software Development Engineer | Seattle, WA; Cupertino, CA | Dec 18, 6:52 PM | [Apply](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
-| Amazon | Junior Software Development Engineer Intern | San Diego, CA | Dec 18, 6:52 PM | [Apply](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | Dec 18, 6:52 PM | [Apply](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | Dec 18, 6:52 PM | [Apply](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) |
-| Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA | Dec 18, 6:52 PM | [Apply](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
-| Jack Henry | Software Engineer Early Career | Monett, MO; Springfield, MO | Dec 18, 6:41 PM | [Apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
-| Cisco | Software Engineer Full Stack / Backend 1 Intern | San Jose, CA | Dec 18, 6:32 PM | [Apply](https://careers.cisco.com/global/en/job/2025924) |
-| Cisco | Software Engineer Full Stack / Backend 1 Intern | Research Triangle Park, Durham, NC; Milpitas, CA; SF; San Jose, CA | Dec 18, 6:15 PM | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) |
-| Tesla | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA | Dec 18, 6:12 PM | [Apply](https://www.tesla.com/careers/search/job/283995) |
-| Tesla | Software Engineer Intern - Robotaxi Experience | Palo Alto, CA | Dec 18, 6:11 PM | [Apply](https://www.tesla.com/careers/search/job/293427) |
-| Tesla | Software Engineer Intern - Linux Update Systems | Palo Alto, CA | Dec 18, 6:11 PM | [Apply](https://www.tesla.com/careers/search/job/293388) |
-| Tesla | Software Integration Engineer Intern | Palo Alto, CA | Dec 18, 6:10 PM | [Apply](https://www.tesla.com/careers/search/job/292366) |
-| Evolve Technology | Front-End Software Engineer Intern | Waltham, MA | Dec 18, 5:32 PM | [Apply](https://apply.workable.com/evolv-technology/j/164E81E772/apply) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
