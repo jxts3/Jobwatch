@@ -4,10 +4,12 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**31 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**32 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Illinois Tool Works | Software Development Intern | Florida | Dec 22, 2:11 PM | [Apply](https://careers.itw.com/global/en/job/JR11781) |
+| Phoenix Contact | Business Intelligence Intern | Harrisburg, PA | Dec 22, 11:55 AM | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
 | Mindy Support | Data Annotator / Reviewer - Aerial Drone Imagery | Remote in USA | Dec 22, 10:53 AM | [Apply](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply) |
 | Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Dec 21, 9:55 PM | [Apply](https://www.tesla.com/careers/search/job/293543) |
 | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | Dec 21, 9:15 PM | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-%28Data-Computer-Science%29-Intern-%28Summer-2027%29-ID-83252/1463531833/?ats=successfactors) |
@@ -21,23 +23,22 @@ My private job board. A script checks for new internships and new grad roles abo
 | Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN; Longmont, CO | Dec 21, 9:13 PM | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level,-Early-Career%29-CO-80501/1437750000/?ats=successfactors) |
 | Verisk | Data Analyst - Commercial Property Insurance Programs | Jersey City, NJ | Dec 21, 7:09 PM | [Apply](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278) |
 | Riddell | AI and Automation Intern | Irving, TX | Dec 21, 7:06 PM | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+| Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | Dec 21, 7:00 PM | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
+| Roche | North America Data Support Intern | Branchburg, NJ | Dec 21, 7:00 PM | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
+| Illinois Tool Works | Software Development Intern | Pennsylvania; Delaware; Washington, DC; Vermont; Connecticut; Florida; New Hampshire; South Carolina; Georgia; Virginia; Rhode Island; NYC; Maryland; Massachusetts; North Carolina; New Jersey; Louisiana | Dec 21, 7:00 PM | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
+| TD Synnex | AI Pioneer Internship | Greenville, SC; Gilbert, AZ; Clearwater, FL | Dec 21, 7:00 PM | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
+| NVIDIA | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | Dec 21, 7:00 PM | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
+| AeroVironment | Software Engineer Intern | Simi Valley, CA | Dec 21, 7:00 PM | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
+| AeroVironment | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Dec 21, 7:00 PM | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
+| CDPHP | Software Engineer | Rochester, NY; De Witt, NY; Utica, NY; Albany, NY; Binghamton, NY; Buffalo, NY | Dec 21, 7:00 PM | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2) |
+| PNC Financial Services | Software Engineer Associate - Multiple Teams | Pittsburgh, PA | Dec 21, 7:00 PM | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) |
+| Cast & Crew | Junior Software Engineer | California | Dec 21, 7:00 PM | [Apply](https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1) |
+| Centific | AI Research & Development Trainee | Redmond, WA | Dec 21, 7:00 PM | [Apply](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Dec 21, 6:35 PM | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
 | Churchill Downs | Junior Data Analyst | Louisville, KY | Dec 21, 6:30 PM | [Apply](https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors) |
 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA | Dec 21, 6:20 PM | [Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | Dec 21, 6:11 PM | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-%28Data-ScientistEngineering%29-Loui/1460543600/?ats=successfactors) |
 | Fit Franchise Brands | AI & Systems Integration Coordinator | Manalapan Township, NJ | Dec 21, 6:10 PM | [Apply](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator) |
 | Corbion | Data Lab Intern | Lenexa, KS | Dec 21, 6:04 PM | [Apply](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) |
-| UMRF Ventures Website | Associate AI Solutions Developer | Memphis, TN | Dec 21, 4:46 PM | [Apply](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |
-| Port Authority NY NJ | Business & Data Analytics Intern | NYC | Dec 21, 3:03 PM | [Apply](https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false) |
-| CapTech Consulting | Data Engineering Associate Consultant | Philadelphia, PA; Richmond, VA; Charlotte, NC; Columbus, OH; Denver, CO; Atlanta, GA | Dec 21, 2:54 PM | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097) |
-| Element Biosciences | Software Development Intern | San Diego, CA | Dec 21, 2:51 PM | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |
-| Tesla | Embedded Software Engineer Intern | Palo Alto, CA | Dec 21, 2:44 PM | [Apply](https://www.tesla.com/careers/search/job/293546) |
-| Tastylive | Junior Software Engineer | Chicago, IL | Dec 21, 2:34 PM | [Apply](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
-| tastytrade | Junior Software Engineer | Chicago, IL | Dec 21, 2:34 PM | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
-| The Wonderful Company | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA; LA | Dec 21, 2:30 PM | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968) |
-| CenturyLink | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA | Dec 21, 2:29 PM | [Apply](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors) |
-| CenturyLink | Software Engineer 2 | San Jose, CA | Dec 21, 2:29 PM | [Apply](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
-| PURIS | Business Intelligence Developer | Minneapolis, MN | Dec 21, 2:17 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
-| Henry Ford Health | College Intern Data Analytics | Troy, MI | Dec 21, 1:12 PM | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
