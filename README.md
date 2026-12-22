@@ -4,10 +4,11 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**35 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**31 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Mindy Support | Data Annotator / Reviewer - Aerial Drone Imagery | Remote in USA | Dec 22, 10:53 AM | [Apply](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply) |
 | Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Dec 21, 9:55 PM | [Apply](https://www.tesla.com/careers/search/job/293543) |
 | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | Dec 21, 9:15 PM | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-%28Data-Computer-Science%29-Intern-%28Summer-2027%29-ID-83252/1463531833/?ats=successfactors) |
 | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | Dec 21, 9:15 PM | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-%28Summer-2027%29-ID-83252/1463551533/?ats=successfactors) |
@@ -38,10 +39,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | CenturyLink | Software Engineer 2 | San Jose, CA | Dec 21, 2:29 PM | [Apply](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
 | PURIS | Business Intelligence Developer | Minneapolis, MN | Dec 21, 2:17 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
 | Henry Ford Health | College Intern Data Analytics | Troy, MI | Dec 21, 1:12 PM | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) |
-| ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY | Dec 21, 11:00 AM | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
-| Greenwood Village South | Data Engineering Associate | Des Moines, IA | Dec 21, 10:57 AM | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985) |
-| Trane Technologies | Accelerated Development Program - AI & Analytics | Davidson, NC | Dec 21, 10:35 AM | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7594) |
-| Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Dec 21, 10:28 AM | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
-| Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | Dec 21, 9:32 AM | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
