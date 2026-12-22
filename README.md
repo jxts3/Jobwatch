@@ -8,6 +8,7 @@ My private job board. A script checks for new internships and new grad roles abo
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Dec 21, 9:55 PM | [Apply](https://www.tesla.com/careers/search/job/293543) |
 | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | Dec 21, 9:15 PM | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-%28Data-Computer-Science%29-Intern-%28Summer-2027%29-ID-83252/1463531833/?ats=successfactors) |
 | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | Dec 21, 9:15 PM | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-%28Summer-2027%29-ID-83252/1463551533/?ats=successfactors) |
 | Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI | Greenville, SC | Dec 21, 9:15 PM | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-%28DataAI%29-Co-Op-%28Summer-2027%29-Sout/1463133533/?ats=successfactors) |
@@ -42,6 +43,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | Trane Technologies | Accelerated Development Program - AI & Analytics | Davidson, NC | Dec 21, 10:35 AM | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7594) |
 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Dec 21, 10:28 AM | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | Dec 21, 9:32 AM | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
-| Twenty-Six Defense | Embedded Software Engineer Intern | Roanoke, VA | Dec 21, 12:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
