@@ -4,7 +4,7 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**11 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**10 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | Illinois Tool Works | Software Development Intern | Florida | Dec 22, 2:11 PM | [Apply](https://careers.itw.com/global/en/job/JR11781) |
 | Phoenix Contact | Business Intelligence Intern | Harrisburg, PA | Dec 22, 11:55 AM | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
 | Mindy Support | Data Annotator / Reviewer - Aerial Drone Imagery | Remote in USA | Dec 22, 10:53 AM | [Apply](https://jobs.lever.co/mindy/34875584-7581-4c2a-9232-899f798dd452/apply) |
-| Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Dec 21, 9:55 PM | [Apply](https://www.tesla.com/careers/search/job/293543) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
