@@ -4,10 +4,12 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**25 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**23 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Amazon | Software Development Engineer - Machine Learning/Automated Reasoning | Seattle, WA; Arlington County, Arlington, VA; NYC; Bellevue, WA; Sunnyvale, CA | Dec 24, 2:32 PM | [Apply](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
+| Gainwell Technologies | Associate Software Developer | Remote in USA | Dec 24, 2:29 PM | [Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors) |
 | Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | Dec 24, 10:21 AM | [Apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) |
 | Summit Credit Union | Data Analyst Intern | Cottage Grove, WI | Dec 24, 10:21 AM | [Apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
 | Lilac Solutions | Applied AI Engineer | Berkeley, CA | Dec 24, 5:06 AM | [Apply](https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56) |
@@ -20,7 +22,8 @@ My private job board. A script checks for new internships and new grad roles abo
 | Guardant Health | Software Engineer Intern | Palo Alto, CA | Dec 23, 7:00 PM | [Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
 | Guardant Health | AI/Data Science Intern | Palo Alto, CA | Dec 23, 7:00 PM | [Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) |
 | General Dynamics Information Technology | Software Engineer Junior | Tampa, FL | Dec 23, 7:00 PM | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1) |
-| Q2 | Software Engineer - Fraud Detection | Cary, NC | Dec 23, 7:00 PM | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) |
+| GlobalFoundries | Data Systems and Automation Analyst | Austin, TX | Dec 23, 7:00 PM | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604457) |
+| Hewlett Packard Enterprise | Software Engineer 1 | Sunnyvale, CA | Dec 23, 7:00 PM | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3) |
 | AFL | Business Intelligence Developer | Duncan, SC | Dec 23, 6:54 PM | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c) |
 | Cincinnati Financial | Data Science Intern | Fairfield, OH | Dec 23, 6:44 PM | [Apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
 | Soleo Health | Junior Software Engineer | Chesterfield, MO | Dec 23, 6:35 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796) |
@@ -28,10 +31,5 @@ My private job board. A script checks for new internships and new grad roles abo
 | KIPP DC | Data Analyst Intern | Washington, DC | Dec 23, 6:05 PM | [Apply](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) |
 | OceanX | Data & AI Intern | NYC | Dec 23, 4:28 PM | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) |
 | OceanX | Ocean Data Applications Intern | NYC | Dec 23, 4:26 PM | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301906004) |
-| INTERA | Environmental Science Intern - Data Management & Technology | Richland, WA | Dec 23, 2:43 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
-| Port Authority NY NJ | Roadside Tolling and Data Analytics Intern | NYC | Dec 23, 2:39 PM | [Apply](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false) |
-| Siemens | Software Engineer - C++ / Digital Logic Design | Burlington, MA | Dec 23, 2:09 PM | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/534061) |
-| Cognitiv | Machine Learning Engineer New Grad - Features | San Mateo, CA | Dec 23, 12:30 PM | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) |
-| Engelhart | Quantitative Research Intern | Houston, TX | Dec 23, 11:08 AM | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
 
 Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.
