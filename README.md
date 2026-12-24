@@ -4,10 +4,14 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**17 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**21 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| United Mailing Services | Entry-Level Data Analyst | Brookfield, WI | Dec 23, 9:38 PM | [Apply](https://unitedmailingservices.bamboohr.com/careers/48/) |
+| CHS | Data Engineer - Associate | Inver Grove Heights, MN | Dec 23, 9:25 PM | [Apply](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors) |
+| Emerson Electric | Software Developer - C#/.NET | Round Rock, TX | Dec 23, 9:24 PM | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844) |
+| Consumers Credit Union | Enterprise Data Solutions Intern | Lake Forest, IL | Dec 23, 9:08 PM | [Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) |
 | AFL | Business Intelligence Developer | Duncan, SC | Dec 23, 6:54 PM | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c) |
 | Cincinnati Financial | Data Science Intern | Fairfield, OH | Dec 23, 6:44 PM | [Apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
 | Soleo Health | Junior Software Engineer | Chesterfield, MO | Dec 23, 6:35 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796) |
