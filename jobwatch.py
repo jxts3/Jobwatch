@@ -64,8 +64,20 @@ ALERTS = {
 # Locations containing any of these are dropped (rough non US filter).
 EXCLUDE_LOCATIONS = [
     "uk", "united kingdom", "canada", "india", "germany", "ireland",
-    "singapore", "china", "australia", "france", "israel", "japan",
+    "singapore", "china", "australia", "france", "israel",
     "netherlands", "mexico", "brazil", "poland", "spain", "italy",
+    "japan", "tokyo", "toronto", "ontario", "quebec", "montreal", "british columbia",
+    "london", "england", "scotland", "glasgow", "new south wales", "queensland", "warsaw", "krakow", "bengaluru", "bangalore", "hyderabad", "pune",
+    "mumbai", "chennai", "gurgaon", "gurugram", "noida", "berlin", "munich", "sydney",
+    "tel aviv", "seoul", "korea", "taiwan", "taipei", "hong kong", "shanghai", "beijing",
+    "shenzhen", "vietnam", "philippines", "manila", "malaysia", "penang", "kuala lumpur",
+    "thailand", "bangkok", "indonesia", "jakarta", "switzerland", "zurich", "sweden",
+    "stockholm", "denmark", "copenhagen", "norway", "finland", "austria", "belgium",
+    "romania", "bucharest", "portugal", "lisbon", "hungary", "budapest", "czech",
+    "prague", "serbia", "belgrade", "ukraine", "greece", "turkey", "egypt", "uae",
+    "united arab emirates", "dubai", "saudi arabia", "south africa", "new zealand",
+    "argentina", "colombia", "chile", "peru", "costa rica", "barcelona", "madrid",
+    "amsterdam",
 ]
 
 INTERN_TERM = "Summer 2027"          # Simplify internship list filter
@@ -100,8 +112,8 @@ SMARTRECRUITERS = []
 # Workday: from a link like https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
 # the three parts are (tenant, server, site) = ("nvidia", "wd5", "NVIDIAExternalCareerSite")
 WORKDAY = []
-WORKDAY_SEARCH_TEXT = "intern"       # Workday searches for this word first
-WORKDAY_PAGES = 3                    # 20 jobs per page
+WORKDAY_SEARCH_TEXT = "intern"       # extra search for companies with too many new jobs to page through
+WORKDAY_PAGES = 5                    # 20 jobs per page, newest first
 
 # Adzuna: free key at developer.adzuna.com. Put the values in environment
 # variables ADZUNA_ID and ADZUNA_KEY (GitHub: repo Settings > Secrets).
@@ -116,9 +128,11 @@ ADZUNA_MAX_DAYS_OLD = 2
 # point at Greenhouse, Lever, Ashby, Workday and SmartRecruiters boards, so
 # every company Simplify has ever listed gets watched directly, which is
 # faster than waiting for Simplify to add the new posting.
-AUTO_DISCOVER = False
+AUTO_DISCOVER = True
 AUTO_WORKDAY = True       # Workday is the biggest group and the most likely to block you
 WORKERS = 16              # how many boards are read at the same time
+WORKDAY_WORKERS = 6       # gentler, because many companies share Workday's servers
+BOARD_MINUTES = 6         # stop reading company boards after this long
 
 # Optional instant phone push through ntfy.sh (free, no account).
 # Pick a long random topic name, install the ntfy app, subscribe to it, and
@@ -251,6 +265,10 @@ def get_json(url, **kw):
 def post_json(url, body):
     try:
         r = requests.post(url, json=body, headers=HEADERS, timeout=30)
+        if r.status_code == 429:   # "too many requests": wait as asked, try once more
+            wait = r.headers.get("Retry-After", "")
+            time.sleep(min(int(wait) if wait.isdigit() else 5, 15))
+            r = requests.post(url, json=body, headers=HEADERS, timeout=30)
         r.raise_for_status()
         return r.json()
     except Exception as e:
@@ -272,8 +290,12 @@ def run_parallel(fn, items, workers=WORKERS):
 
 
 def location_ok(loc):
-    l = " " + (loc or "").lower().replace(",", " ").replace(";", " ") + " "
-    return not any(f" {x} " in l for x in EXCLUDE_LOCATIONS)
+    """True if at least one of the job's locations looks like it is in the US."""
+    def ok(place):
+        words = " " + " ".join(re.findall(r"[^\W\d_]+", place.lower())) + " "
+        words = words.replace(" new mexico ", " nm ")
+        return not any(f" {x} " in words for x in EXCLUDE_LOCATIONS)
+    return any(ok(p) for p in (loc or "").split(";"))
 
 
 def iso_to_epoch(s):
@@ -293,7 +315,8 @@ def workday_posted_to_epoch(text):
     if "today" in t:
         return time.time()
     if "yesterday" in t:
-        return time.time() - 23 * 3600   # day level only, so we guess 23h
+        # Day level only, so use the latest it could be: midnight US Eastern.
+        return (time.time() - 5 * 3600) // 86400 * 86400 + 5 * 3600
     m = re.search(r"(\d+)\+?\s*day", t)
     return time.time() - int(m.group(1)) * 86400 if m else None
 
@@ -361,6 +384,21 @@ LINK_PATTERNS = {
 }
 
 
+BOARD_NAMES = {}   # board -> company name as Simplify writes it
+
+
+def board_name(b):
+    return BOARD_NAMES.get(b, b)
+
+
+def job_link_id(url):
+    """The same job can have slightly different links. Boil them down to one."""
+    url = re.sub(r"^https?://|[?#].*$", "", url or "").rstrip("/")
+    url = re.sub(r"/(apply|application)$", "", url)
+    url = re.sub(r"^boards\.", "job-boards.", url)
+    return re.sub(r"/[a-z]{2}-[A-Z]{2}/", "/", url).lower()
+
+
 def discover_boards():
     """Read every Simplify link and collect the company boards inside them."""
     found = {k: set() for k in LINK_PATTERNS}
@@ -372,7 +410,11 @@ def discover_boards():
             for kind, pat in LINK_PATTERNS.items():
                 m = pat.search(url)
                 if m:
-                    found[kind].add(m.groups() if kind == "workday" else m.group(1))
+                    board = m.groups() if kind == "workday" else m.group(1)
+                    if board in ("embed", "company"):
+                        continue
+                    found[kind].add(board)
+                    BOARD_NAMES[board] = j.get("company_name") or m.group(1)
     return found
 
 
@@ -393,7 +435,7 @@ def all_boards():
 def gh_board(b):
     data = get_json(f"https://boards-api.greenhouse.io/v1/boards/{b}/jobs")
     return [make_job(
-        f"Greenhouse {b}", b, j.get("title", ""), j.get("absolute_url", ""),
+        f"Greenhouse {b}", board_name(b), j.get("title", ""), j.get("absolute_url", ""),
         (j.get("location") or {}).get("name", ""),
         iso_to_epoch(j.get("first_published")), j["id"])
         for j in (data or {}).get("jobs", [])]
@@ -404,7 +446,7 @@ def lever_board(b):
     for j in get_json(f"https://api.lever.co/v0/postings/{b}?mode=json") or []:
         created = j.get("createdAt")
         out.append(make_job(
-            f"Lever {b}", b, j.get("text", ""), j.get("hostedUrl", ""),
+            f"Lever {b}", board_name(b), j.get("text", ""), j.get("hostedUrl", ""),
             (j.get("categories") or {}).get("location", ""),
             created / 1000 if created else None, j["id"]))
     return out
@@ -413,7 +455,7 @@ def lever_board(b):
 def ashby_board(b):
     data = get_json(f"https://api.ashbyhq.com/posting-api/job-board/{b}")
     return [make_job(
-        f"Ashby {b}", b, j.get("title", ""), j.get("jobUrl", ""),
+        f"Ashby {b}", board_name(b), j.get("title", ""), j.get("jobUrl", ""),
         j.get("location", ""), iso_to_epoch(j.get("publishedAt")), j["id"])
         for j in (data or {}).get("jobs", [])]
 
@@ -425,9 +467,11 @@ def smart_board(b):
     out = []
     for j in (data or {}).get("content", []):
         loc = j.get("location") or {}
+        if (loc.get("country") or "us").lower() != "us":
+            continue
         place = ", ".join(x for x in [loc.get("city"), loc.get("region"), loc.get("country")] if x)
         out.append(make_job(
-            f"SmartRecruiters {b}", b, j.get("name", ""),
+            f"SmartRecruiters {b}", board_name(b), j.get("name", ""),
             f"https://jobs.smartrecruiters.com/{b}/{j['id']}", place,
             iso_to_epoch(j.get("releasedDate")), j["id"]))
     return out
@@ -437,19 +481,36 @@ def workday_board(t):
     tenant, server, site = t
     base = f"https://{tenant}.{server}.myworkdayjobs.com"
     out = []
-    for page in range(WORKDAY_PAGES):
+
+    def read_page(text, page):
+        """Returns (jobs on the page, how many of those are from today or yesterday)."""
         data = post_json(
             f"{base}/wday/cxs/{tenant}/{site}/jobs",
-            {"appliedFacets": {}, "limit": 20, "offset": page * 20,
-             "searchText": WORKDAY_SEARCH_TEXT})
-        posts = (data or {}).get("jobPostings", [])
+            {"appliedFacets": {}, "limit": 20, "offset": page * 20, "searchText": text})
+        posts = (data or {}).get("jobPostings") or []
+        recent = 0
         for j in posts:
-            path = j.get("externalPath", "")
+            path = j.get("externalPath") or ""
+            place = j.get("locationsText") or ""
+            if not place or re.match(r"\d+ Locations", place):   # the link names the main one
+                m = re.match(r"/job/([^/]+)/", path)
+                place = m.group(1).replace("-", " ") if m else place
+            posted = workday_posted_to_epoch(j.get("postedOn"))
+            recent += bool(posted and posted > time.time() - 48 * 3600)
             out.append(make_job(
-                f"Workday {tenant}", tenant, j.get("title", ""),
-                f"{base}/{site}{path}", j.get("locationsText", ""),
-                workday_posted_to_epoch(j.get("postedOn")), path))
-        if len(posts) < 20:
+                f"Workday {tenant}", board_name(t), j.get("title", ""),
+                f"{base}/{site}{path}", place, posted, path))
+        return len(posts), recent
+
+    # With no search text Workday lists the newest first, so stop at the first
+    # page that is not all recent.
+    for page in range(WORKDAY_PAGES):
+        count, recent = read_page("", page)
+        if count < 20 or recent < count:
+            return out
+    # Very busy company: look for internships by name as well.
+    for page in range(3):
+        if read_page(WORKDAY_SEARCH_TEXT, page)[0] < 20:
             break
     return out
 
@@ -624,6 +685,13 @@ def check_employer_dates(jobs):
     todo = [j for j in jobs if not j["confirmed"] and j["source"] != "Adzuna" and j["url"]]
     cache.update(run_parallel(one, sorted({j["url"] for j in todo if stale(j["url"])})))
 
+    # Workday only says "Today" or "Yesterday". Remember the first answer, so a
+    # job keeps its time instead of looking brand new on every run.
+    for j in jobs:
+        if j["source"].startswith("Workday ") and j["posted"]:
+            hit = cache.setdefault(j["url"], {"date": None, "checked": int(now)})
+            hit["date"] = j["posted"] = min(j["posted"], hit["date"] or now)
+
     for j in todo:
         date = cache[j["url"]]["date"]
         if date:
@@ -721,7 +789,7 @@ def write_readme(jobs, new_keys):
         ]
         lines += [readme_row(j, tz, new_keys) for j in unsure]
         lines += ["", "</details>"]
-    lines += ["", "Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.", ""]
+    lines += ["", "Built from company job boards and the public Simplify lists, filtered with Boolean alerts.", ""]
     Path("README.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -878,13 +946,17 @@ def main():
     print("Watching boards: " + ", ".join(f"{k} {len(v)}" for k, v in boards.items()),
           file=sys.stderr)
 
+    def in_time(fn):
+        """Skip boards once the time budget is spent, so a run always finishes."""
+        return lambda b: fn(b) if time.time() - started < BOARD_MINUTES * 60 else []
+
     # Fastest sources first, so the dedupe step keeps the fastest copy.
     all_jobs = []
-    all_jobs += run_parallel(gh_board, sorted(boards["greenhouse"]))
-    all_jobs += run_parallel(lever_board, sorted(boards["lever"]))
-    all_jobs += run_parallel(ashby_board, sorted(boards["ashby"]))
-    all_jobs += run_parallel(smart_board, sorted(boards["smart"]))
-    all_jobs += run_parallel(workday_board, sorted(boards["workday"]), workers=6)
+    all_jobs += run_parallel(in_time(gh_board), sorted(boards["greenhouse"]))
+    all_jobs += run_parallel(in_time(lever_board), sorted(boards["lever"]))
+    all_jobs += run_parallel(in_time(ashby_board), sorted(boards["ashby"]))
+    all_jobs += run_parallel(in_time(smart_board), sorted(boards["smart"]))
+    all_jobs += run_parallel(in_time(workday_board), sorted(boards["workday"]), workers=WORKDAY_WORKERS)
     all_jobs += fetch_adzuna()
     all_jobs += fetch_simplify()
     print(f"Read {len(all_jobs)} jobs in {time.time() - started:.0f}s, "
@@ -904,11 +976,13 @@ def main():
 
     # Ghost filter 2: the same company + title from two sources counts once.
     # Sources are in order of speed, so the first copy kept is the fastest one.
-    unique, seen_pairs = [], set()
+    unique, seen_pairs, seen_links = [], set(), set()
     for j in matched:
         pair = (j["company"].lower().strip(), j["title"].lower().strip(), j["location"].lower())
-        if pair not in seen_pairs:
+        link = job_link_id(j["url"])
+        if pair not in seen_pairs and link not in seen_links:
             seen_pairs.add(pair)
+            seen_links.add(link)
             unique.append(j)
     matched = unique
 
