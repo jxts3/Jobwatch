@@ -13,7 +13,7 @@ My private job board. A script checks for new internships and new grad roles abo
 | Huntington Ingalls Industries | Software Engineer | Pocasset, Bourne, MA | Dec 26, 6:02 AM | [Apply](https://jobs.hii-tsd.com/job/Pocasset,-MA-Software-Engineer-30476-Mass/1435413100/?ats=successfactors) |
 | MIT Lincoln Laboratory | Summer Research Program Intern - Homeland Sensors and Analytics Group | Lexington, MA | Dec 26, 3:00 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-%28Group-45%29-MA-02420/1444705100/?ats=successfactors) |
 
-<details><summary><b>Date not confirmed (33)</b></summary>
+<details><summary><b>Date not confirmed (28)</b></summary>
 
 The employer's own posting date could not be read. The time is when Simplify or Adzuna listed the job, so these may be much older.
 
@@ -47,11 +47,6 @@ The employer's own posting date could not be read. The time is when Simplify or 
 | Valley National Bank | Data and Transformation Associate | Morristown, NJ; NYC | Dec 26, 5:53 AM | [Apply](https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001243467900) |
 | Mativ Holdings | Data Science and Business Analytics Intern | Alpharetta, GA | Dec 26, 5:28 AM | [Apply](https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors) |
 | Dallas Mavericks | Business Analytics Intern | Dallas, TX | Dec 26, 5:16 AM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) |
-| Spatial Front | Associate Software Developer | Arlington County, Arlington, VA | Dec 25, 2:49 PM | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504) |
-| PlanetiQ | Entry-Level Full-Stack Software Engineer | Golden, CO | Dec 25, 2:44 PM | [Apply](https://planetiq.breezy.hr/p/5df2cc644ea5/apply) |
-| PlanetiQ | Entry-Level Embedded Software Engineer | Golden, CO | Dec 25, 2:44 PM | [Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply) |
-| Stellantis | Product Design Office – AI Design Intern - PDO | Auburn Hills, MI | Dec 25, 2:22 PM | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206) |
-| Stellantis | Planning Student Program Intern - Data Analytics | Auburn Hills, MI; Remote in USA | Dec 25, 2:22 PM | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300) |
 
 </details>
 
