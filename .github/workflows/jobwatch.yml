@@ -63,11 +63,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp seen.json /tmp/seen.json
           cp README.md /tmp/README.md
+          cp employer_dates.json /tmp/employer_dates.json
           git fetch origin main
           git reset --hard origin/main
           cp /tmp/seen.json seen.json
           cp /tmp/README.md README.md
-          git add seen.json README.md
+          cp /tmp/employer_dates.json employer_dates.json
+          git add seen.json README.md employer_dates.json
           git diff --cached --quiet || (git commit -m "update job list" && git push origin HEAD:main)
 
       # Publish docs/index.html as your job board page.

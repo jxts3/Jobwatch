@@ -18,14 +18,16 @@ SOURCES (mailboxes)
 RUN:  python jobwatch.py        (needs Python 3.9+ and: pip install requests)
 """
 
+import html
 import json
 import os
 import re
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 
 import requests
 
@@ -77,6 +79,8 @@ GHOST_TITLE_WORDS = [
 ]
 MAX_RESULTS_PER_RUN = 60
 SEEN_FILE = Path("seen.json")
+DATES_FILE = Path("employer_dates.json")   # employer dates already looked up
+DATE_RETRY_HOURS = 3                 # how long to wait before retrying a failed lookup
 HEADERS = {"User-Agent": "Mozilla/5.0 personal-jobwatch/2.0"}
 
 # ======================================================================
@@ -294,12 +298,18 @@ def workday_posted_to_epoch(text):
     return time.time() - int(m.group(1)) * 86400 if m else None
 
 
+LISTING_SITES = ("Simplify", "Adzuna")   # not the employer, so dates need checking
+
+
 def make_job(source, company, title, url, location, posted, job_id, tag=""):
     """Every source is converted to this one shape."""
     return {
         "key": f"{source}:{job_id}", "source": source, "company": company,
         "title": title, "url": url, "location": location, "posted": posted,
         "match_text": f"{title} {tag}",
+        # Company feeds carry the employer's own date. Simplify and Adzuna
+        # only say when THEY listed the job, so section 6 checks those.
+        "confirmed": bool(posted) and not source.startswith(LISTING_SITES),
     }
 
 # ======================================================================
@@ -385,7 +395,7 @@ def gh_board(b):
     return [make_job(
         f"Greenhouse {b}", b, j.get("title", ""), j.get("absolute_url", ""),
         (j.get("location") or {}).get("name", ""),
-        iso_to_epoch(j.get("updated_at")), j["id"])
+        iso_to_epoch(j.get("first_published")), j["id"])
         for j in (data or {}).get("jobs", [])]
 
 
@@ -464,7 +474,169 @@ def fetch_adzuna():
     return jobs
 
 # ======================================================================
-# 6. NOTEBOOK + MAIN
+# 6. THE EMPLOYER DATE CHECK
+# ======================================================================
+# Analogy: Simplify's date is when the letter reached the sorting office.
+# This opens the letter and reads the date the employer wrote on it.
+# Each lookup returns the LATEST moment the job could have been posted,
+# or None when the employer does not say.
+
+GH_JOB_RE = re.compile(r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/([^/?#]+)/jobs/(\d+)")
+LEVER_JOB_RE = re.compile(r"jobs\.lever\.co/([^/?#]+)/([0-9a-f-]{36})")
+ASHBY_JOB_RE = re.compile(r"jobs\.ashbyhq\.com/([^/?#]+)/([0-9a-f-]{36})")
+SMART_JOB_RE = re.compile(r"(?:jobs|careers)\.smartrecruiters\.com/([^/?#]+)/(\d+)")
+WD_JOB_RE = re.compile(
+    r"https?://(([^./]+)\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([^/?#]+)(/job/[^?#]+)")
+WD_SITE_JOB_RE = re.compile(
+    r"https?://(wd\d+\.myworkdaysite\.com)/(?:[a-z]{2}-[A-Z]{2}/)?recruiting/([^/?#]+)/([^/?#]+)(/job/[^?#]+)")
+ADP_JOB_RE = re.compile(r"workforcenow\.adp\.com/.*recruitment\.html\?")
+ORACLE_JOB_RE = re.compile(
+    r"https?://([^/]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[^/]+/sites/([^/?#]+)/job/(\d+)")
+# SuccessFactors: <meta itemprop="datePosted" content="Tue Dec 22 08:00:00 UTC 2026">
+META_DATE_RE = re.compile(r"""itemprop=["']datePosted["']\s+content=["']([^"']+)["']""", re.I)
+# UltiPro / UKG keep the job as JSON inside the page.
+UKG_DATE_RE = re.compile(r'CandidateOpportunityDetail\(.*?"PostedDate":"([^"]+)"', re.S)
+LD_JSON_RE = re.compile(
+    r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", re.S | re.I)
+
+
+def latest_epoch(s):
+    """Turn an employer's date into the latest moment it could mean.
+    A bare day like 2026-12-24 could be any time that day, so use its end
+    (US Eastern) and give the job the benefit of the doubt."""
+    s = str(s or "").strip()
+    m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})(?:T00:00(?::00(?:\.0+)?)?(?:Z|[+-]\d\d:?\d\d)?)?$", s)
+    if m:
+        try:
+            day = datetime(*map(int, m.groups()), tzinfo=timezone.utc)
+        except ValueError:
+            return None
+        return (day + timedelta(days=1, hours=5)).timestamp()
+    try:
+        when = datetime.strptime(s, "%a %b %d %H:%M:%S UTC %Y").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return iso_to_epoch(s)
+    # Midnight in a US time zone also means "some time that day".
+    if when.hour <= 8 and when.minute == when.second == 0:
+        when += timedelta(days=1)
+    return when.timestamp()
+
+
+def find_job_postings(node):
+    """Collect every schema.org JobPosting inside a JSON-LD block."""
+    if isinstance(node, list):
+        return [p for x in node for p in find_job_postings(x)]
+    if not isinstance(node, dict):
+        return []
+    kind = node.get("@type")
+    if "JobPosting" in (kind if isinstance(kind, list) else [kind]):
+        return [node]
+    return [p for x in node.values() for p in find_job_postings(x)]
+
+
+def page_date(text):
+    """Many career pages hide a JobPosting block for Google with datePosted."""
+    dates = set()
+    for block in LD_JSON_RE.findall(text):
+        for raw in (block, html.unescape(block)):
+            try:
+                data = json.loads(raw, strict=False)
+            except ValueError:
+                continue
+            dates |= {str(p["datePosted"]) for p in find_job_postings(data) if p.get("datePosted")}
+            break
+    if not dates:
+        dates = set(META_DATE_RE.findall(text)) or set(UKG_DATE_RE.findall(text))
+    # Several different dates means a list of jobs, so we can't tell which is ours.
+    return latest_epoch(dates.pop()) if len(dates) == 1 else None
+
+
+def lookup_employer_date(url):
+    def get(link):
+        r = requests.get(link, headers=HEADERS, timeout=15)
+        r.raise_for_status()
+        return r
+
+    m = WD_JOB_RE.search(url) or WD_SITE_JOB_RE.search(url)
+    if m:
+        host, tenant, site, path = m.groups()
+        path = re.sub(r"/apply.*$", "", path.rstrip("/"))
+        info = get(f"https://{host}/wday/cxs/{tenant}/{site}{path}").json().get("jobPostingInfo") or {}
+        return latest_epoch(info.get("startDate")) or workday_posted_to_epoch(info.get("postedOn"))
+    m = GH_JOB_RE.search(url)
+    if m:
+        return latest_epoch(get(
+            "https://boards-api.greenhouse.io/v1/boards/{}/jobs/{}".format(*m.groups())
+        ).json().get("first_published"))
+    m = LEVER_JOB_RE.search(url)
+    if m:
+        created = get("https://api.lever.co/v0/postings/{}/{}".format(*m.groups())).json().get("createdAt")
+        return created / 1000 if created else None
+    m = ASHBY_JOB_RE.search(url)
+    if m:
+        jobs = get(f"https://api.ashbyhq.com/posting-api/job-board/{m.group(1)}").json().get("jobs", [])
+        return next((latest_epoch(j.get("publishedAt")) for j in jobs if j.get("id") == m.group(2)), None)
+    m = SMART_JOB_RE.search(url)
+    if m:
+        return latest_epoch(get(
+            "https://api.smartrecruiters.com/v1/companies/{}/postings/{}".format(*m.groups())
+        ).json().get("releasedDate"))
+    if ADP_JOB_RE.search(url):
+        q = parse_qs(urlparse(url).query)
+        return latest_epoch(get(
+            "https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/"
+            f"job-requisitions/{q['jobId'][0]}?cid={q['cid'][0]}").json().get("postDate"))
+    m = ORACLE_JOB_RE.search(url)
+    if m:
+        host, site, job = m.groups()
+        items = get(
+            f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+            f"?expand=all&onlyData=true&finder=ById;Id=%22{job}%22,siteNumber={site}"
+        ).json().get("items") or [{}]
+        return latest_epoch(items[0].get("ExternalPostedStartDate"))
+    return page_date(get(url).text)
+
+
+def check_employer_dates(jobs):
+    """Replace listing-site dates with the employer's own date where we can.
+    Answers are kept in employer_dates.json so each job is looked up once."""
+    try:
+        cache = json.loads(DATES_FILE.read_text())
+    except (OSError, ValueError):
+        cache = {}
+    now = time.time()
+
+    def stale(url):
+        hit = cache.get(url)
+        return not hit or (hit["date"] is None and now - hit["checked"] > DATE_RETRY_HOURS * 3600)
+
+    def one(url):
+        try:
+            date = lookup_employer_date(url)
+        except Exception as e:
+            print(f"No employer date: {url} ({str(e)[:100]})", file=sys.stderr)
+            date = None
+        if date and date > now + 2 * 86400:   # a future date is a mistake
+            date = None
+        return [(url, {"date": date, "checked": int(now)})]
+
+    # Adzuna links go to Adzuna's own page, so they can't be confirmed.
+    todo = [j for j in jobs if not j["confirmed"] and j["source"] != "Adzuna" and j["url"]]
+    cache.update(run_parallel(one, sorted({j["url"] for j in todo if stale(j["url"])})))
+
+    for j in todo:
+        date = cache[j["url"]]["date"]
+        if date:
+            j["posted"] = min(date, j["posted"] or now, now)
+            j["confirmed"] = True
+    print(f"Employer date confirmed for {sum(j['confirmed'] for j in jobs)} of {len(jobs)} jobs",
+          file=sys.stderr)
+
+    keep = {u: v for u, v in cache.items() if now - v["checked"] < 7 * 86400}
+    DATES_FILE.write_text(json.dumps(keep, indent=0, sort_keys=True))
+
+# ======================================================================
+# 7. NOTEBOOK + MAIN
 # ======================================================================
 
 def load_seen():
@@ -492,6 +664,16 @@ def md_link(url):
     return (url or "").replace(" ", "%20").replace("(", "%28").replace(")", "%29")
 
 
+def readme_row(j, tz, new_keys):
+    if j["posted"]:
+        when = datetime.fromtimestamp(j["posted"], tz).strftime("%b %d, %I:%M %p").replace(" 0", " ")
+    else:
+        when = "date unknown"
+    tag = " 🆕" if j["key"] in new_keys else ""
+    return (f"| {md_clean(j['company'])}{tag} | {md_clean(j['title'])} | "
+            f"{md_clean(j['location'])} | {when} | [Apply]({md_link(j['url'])}) |")
+
+
 def write_readme(jobs, new_keys):
     try:
         from zoneinfo import ZoneInfo
@@ -504,7 +686,9 @@ def write_readme(jobs, new_keys):
         owner, name = repo.split("/", 1)
         page = f"https://{owner}.github.io/{name}/"
 
-    rows = sorted(jobs, key=lambda j: j["posted"] or 0, reverse=True)[:README_MAX_ROWS]
+    jobs = sorted(jobs, key=lambda j: j["posted"] or 0, reverse=True)
+    rows = [j for j in jobs if j["confirmed"]][:README_MAX_ROWS]
+    unsure = [j for j in jobs if not j["confirmed"]][:README_MAX_ROWS]
     lines = [
         "# Jobwatch",
         "",
@@ -521,18 +705,22 @@ def write_readme(jobs, new_keys):
         "| Company | Role | Location | Posted | Apply |",
         "| --- | --- | --- | --- | --- |",
     ]
-    for j in rows:
-        if j["posted"]:
-            when = datetime.fromtimestamp(j["posted"], tz).strftime("%b %d, %I:%M %p").replace(" 0", " ")
-        else:
-            when = "date unknown"
-        tag = " 🆕" if j["key"] in new_keys else ""
-        lines.append(
-            f"| {md_clean(j['company'])}{tag} | {md_clean(j['title'])} | "
-            f"{md_clean(j['location'])} | {when} | [Apply]({md_link(j['url'])}) |"
-        )
+    lines += [readme_row(j, tz, new_keys) for j in rows]
     if not rows:
         lines.append("| No matches right now | | | | |")
+    if unsure:
+        lines += [
+            "",
+            f"<details><summary><b>Date not confirmed ({len(unsure)})</b></summary>",
+            "",
+            "The employer's own posting date could not be read. The time is when Simplify or "
+            "Adzuna listed the job, so these may be much older.",
+            "",
+            "| Company | Role | Location | Listed | Apply |",
+            "| --- | --- | --- | --- | --- |",
+        ]
+        lines += [readme_row(j, tz, new_keys) for j in unsure]
+        lines += ["", "</details>"]
     lines += ["", "Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.", ""]
     Path("README.md").write_text("\n".join(lines), encoding="utf-8")
 
@@ -553,7 +741,7 @@ def push_phone(new_jobs):
 
 
 # ======================================================================
-# 7. THE JOB BOARD PAGE  (docs/index.html)
+# 9. THE JOB BOARD PAGE  (docs/index.html)
 # ======================================================================
 # Every run writes a small web page listing every match from the last
 # 24 hours with its Apply link. GitHub Pages publishes it at
@@ -599,6 +787,7 @@ PAGE_TEMPLATE = """<!doctype html>
   <input id="q" placeholder="Search company, title, or place">
   <select id="kind"><option value="">All alerts</option></select>
   <label style="align-self:center"><input type="checkbox" id="hide" style="min-width:0"> hide applied</label>
+  <label style="align-self:center"><input type="checkbox" id="unsure" style="min-width:0"> <span id="unsureText"></span></label>
 </div>
 <div id="list"></div>
 <script>
@@ -622,7 +811,11 @@ function draw() {
   const q = $("q").value.toLowerCase(), kind = $("kind").value, hide = $("hide").checked;
   const list = $("list"); list.textContent = "";
   let shown = 0;
-  JOBS.forEach(j => {
+  // Checked in the browser too, because the page can be hours old.
+  const live = JOBS.filter(j => !j.p || Date.now() - j.p < __HOURS__ * 3600000);
+  const sure = live.filter(j => j.v), pool = $("unsure").checked ? live : sure;
+  $("unsureText").textContent = "show date not confirmed (" + (live.length - sure.length) + ")";
+  pool.forEach(j => {
     const text = (j.c + " " + j.t + " " + j.l).toLowerCase();
     if (q && !text.includes(q)) return;
     if (kind && !j.a.includes(kind)) return;
@@ -641,6 +834,11 @@ function draw() {
     const meta = document.createElement("div"); meta.className = "meta";
     const a = age(j.p);
     const ageEl = document.createElement("span"); ageEl.className = "age " + a.cls; ageEl.textContent = a.text;
+    if (j.p && !j.v) {
+      ageEl.textContent = "listed " + a.text; ageEl.className = "age";
+      ageEl.title = "The employer's own posting date could not be read, so this job may be older.";
+      ageEl.append(" (employer date unconfirmed)");
+    }
     meta.append(ageEl, " | " + (j.l || "location not listed") + " | " + j.a.join(", ") + " | ");
     const btn = document.createElement("a"); btn.href = "#"; btn.style.color = "#8b98a5";
     btn.textContent = done.has(j.k) ? "undo applied" : "mark applied";
@@ -650,9 +848,9 @@ function draw() {
     row.append(left, ap, meta); list.append(row);
   });
   if (!shown) { const e = document.createElement("div"); e.className = "empty"; e.textContent = "Nothing matches right now."; list.append(e); }
-  $("sub").textContent = shown + " of " + JOBS.length + " matches from the last " + __HOURS__ + " hours. Page built " + new Date(BUILT).toLocaleTimeString() + ".";
+  $("sub").textContent = shown + " of " + pool.length + " matches from the last " + __HOURS__ + " hours. Page built " + new Date(BUILT).toLocaleTimeString() + ".";
 }
-["q", "kind", "hide"].forEach(id => $(id).addEventListener("input", draw));
+["q", "kind", "hide", "unsure"].forEach(id => $(id).addEventListener("input", draw));
 draw();
 </script></body></html>
 """
@@ -663,15 +861,15 @@ def write_page(jobs, new_keys):
     data = [{
         "k": j["key"], "c": j["company"], "t": j["title"], "l": j["location"],
         "p": int(j["posted"] * 1000) if j["posted"] else None,
-        "a": j["alerts"], "u": j["url"], "n": j["key"] in new_keys,
+        "a": j["alerts"], "u": j["url"], "n": j["key"] in new_keys, "v": j["confirmed"],
     } for j in jobs]
     data.sort(key=lambda d: d["p"] or 0, reverse=True)
     blob = json.dumps(data).replace("</", "<\\/")   # keeps the script tag safe
-    html = (PAGE_TEMPLATE.replace("__DATA__", blob)
+    page = (PAGE_TEMPLATE.replace("__DATA__", blob)
             .replace("__BUILT__", str(int(time.time() * 1000)))
             .replace("__HOURS__", str(MAX_AGE_HOURS)))
     PAGE_DIR.mkdir(exist_ok=True)
-    (PAGE_DIR / "index.html").write_text(html, encoding="utf-8")
+    (PAGE_DIR / "index.html").write_text(page, encoding="utf-8")
 
 
 def main():
@@ -715,25 +913,29 @@ def main():
     matched = unique
 
     seen = load_seen() or set()
-    new_jobs = [j for j in matched if j["key"] not in seen]
 
     # Freshness rule: nothing older than MAX_AGE_HOURS.
     cutoff = time.time() - MAX_AGE_HOURS * 3600
-    new_jobs = [j for j in new_jobs
-                if (j["posted"] and j["posted"] >= cutoff)
-                or (j["posted"] is None and SHOW_UNDATED)]
 
+    def is_fresh(j):
+        return j["posted"] >= cutoff if j["posted"] else SHOW_UNDATED
+
+    # First by the listing site's date (free), then by the employer's own date.
+    fresh = [j for j in matched if is_fresh(j)]
+    check_employer_dates(fresh)
+    fresh = [j for j in fresh if is_fresh(j)]
+
+    # Job board page: everything fresh, not only the new ones. Alerts are only
+    # for confirmed jobs; the rest go in a separate "date not confirmed" list.
+    new_jobs = [j for j in fresh if j["confirmed"] and j["key"] not in seen]
     new_jobs.sort(key=lambda j: j["posted"] or 0, reverse=True)
-
-    # Job board page: everything fresh, not only the new ones.
-    fresh = [j for j in matched
-             if (j["posted"] and j["posted"] >= cutoff)
-             or (j["posted"] is None and SHOW_UNDATED)]
     new_keys = {j["key"] for j in new_jobs}
     write_page(fresh, new_keys)
     write_readme(fresh, new_keys)
 
-    seen.update(j["key"] for j in matched)
+    # Leave unconfirmed jobs out, so they still alert if a later check confirms them.
+    unconfirmed = {j["key"] for j in fresh if not j["confirmed"]}
+    seen.update(j["key"] for j in matched if j["key"] not in unconfirmed)
     SEEN_FILE.write_text(json.dumps(sorted(seen)))
 
     if not new_jobs:
@@ -754,10 +956,6 @@ def main():
         print(f"  {j['url']}\n")
     if len(new_jobs) > MAX_RESULTS_PER_RUN:
         print(f"...and {len(new_jobs) - MAX_RESULTS_PER_RUN} more.")
-
-
-if __name__ == "__main__":
-    main()
 
 
 if __name__ == "__main__":
