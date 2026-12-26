@@ -4,7 +4,7 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**84 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**83 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,6 @@ My private job board. A script checks for new internships and new grad roles abo
 | Lockheed Martin | Embedded Software Engineer Associate | Grand Prairie, TX | Dec 25, 2:57 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478151819) |
 | Lockheed Martin | Software Engineer - RMS Core | Orlando, FL | Dec 25, 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477956490) |
 | Lockheed Martin | Software Engineer - Modeling & Simulation, RMS Core | Mt Laurel Township, NJ | Dec 25, 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478247901) |
-| Lockheed Martin | Software Engineer Intern - Simulation, RMS Core | Orlando, FL | Dec 25, 2:56 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478289395) |
 | Lockheed Martin | Software Engineer – Early Career - Space | Huntsville, AL | Dec 25, 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305) |
 | Lockheed Martin | Software Engineer Intern - Space | Huntsville, AL | Dec 25, 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263) |
 | Lockheed Martin | Data Analyst Early Career | Fort Worth, TX | Dec 25, 2:55 PM | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478012766) |
