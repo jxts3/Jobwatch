@@ -27,6 +27,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 
 import requests
 
@@ -488,6 +489,13 @@ WD_JOB_RE = re.compile(
     r"https?://(([^./]+)\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([^/?#]+)(/job/[^?#]+)")
 WD_SITE_JOB_RE = re.compile(
     r"https?://(wd\d+\.myworkdaysite\.com)/(?:[a-z]{2}-[A-Z]{2}/)?recruiting/([^/?#]+)/([^/?#]+)(/job/[^?#]+)")
+ADP_JOB_RE = re.compile(r"workforcenow\.adp\.com/.*recruitment\.html\?")
+ORACLE_JOB_RE = re.compile(
+    r"https?://([^/]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[^/]+/sites/([^/?#]+)/job/(\d+)")
+# SuccessFactors: <meta itemprop="datePosted" content="Tue Dec 22 08:00:00 UTC 2026">
+META_DATE_RE = re.compile(r"""itemprop=["']datePosted["']\s+content=["']([^"']+)["']""", re.I)
+# UltiPro / UKG keep the job as JSON inside the page.
+UKG_DATE_RE = re.compile(r'CandidateOpportunityDetail\(.*?"PostedDate":"([^"]+)"', re.S)
 LD_JSON_RE = re.compile(
     r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", re.S | re.I)
 
@@ -504,7 +512,14 @@ def latest_epoch(s):
         except ValueError:
             return None
         return (day + timedelta(days=1, hours=5)).timestamp()
-    return iso_to_epoch(s)
+    try:
+        when = datetime.strptime(s, "%a %b %d %H:%M:%S UTC %Y").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return iso_to_epoch(s)
+    # Midnight in a US time zone also means "some time that day".
+    if when.hour <= 8 and when.minute == when.second == 0:
+        when += timedelta(days=1)
+    return when.timestamp()
 
 
 def find_job_postings(node):
@@ -530,6 +545,8 @@ def page_date(text):
                 continue
             dates |= {str(p["datePosted"]) for p in find_job_postings(data) if p.get("datePosted")}
             break
+    if not dates:
+        dates = set(META_DATE_RE.findall(text)) or set(UKG_DATE_RE.findall(text))
     # Several different dates means a list of jobs, so we can't tell which is ours.
     return latest_epoch(dates.pop()) if len(dates) == 1 else None
 
@@ -564,6 +581,19 @@ def lookup_employer_date(url):
         return latest_epoch(get(
             "https://api.smartrecruiters.com/v1/companies/{}/postings/{}".format(*m.groups())
         ).json().get("releasedDate"))
+    if ADP_JOB_RE.search(url):
+        q = parse_qs(urlparse(url).query)
+        return latest_epoch(get(
+            "https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/"
+            f"job-requisitions/{q['jobId'][0]}?cid={q['cid'][0]}").json().get("postDate"))
+    m = ORACLE_JOB_RE.search(url)
+    if m:
+        host, site, job = m.groups()
+        items = get(
+            f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails"
+            f"?expand=all&onlyData=true&finder=ById;Id=%22{job}%22,siteNumber={site}"
+        ).json().get("items") or [{}]
+        return latest_epoch(items[0].get("ExternalPostedStartDate"))
     return page_date(get(url).text)
 
 
@@ -634,6 +664,16 @@ def md_link(url):
     return (url or "").replace(" ", "%20").replace("(", "%28").replace(")", "%29")
 
 
+def readme_row(j, tz, new_keys):
+    if j["posted"]:
+        when = datetime.fromtimestamp(j["posted"], tz).strftime("%b %d, %I:%M %p").replace(" 0", " ")
+    else:
+        when = "date unknown"
+    tag = " 🆕" if j["key"] in new_keys else ""
+    return (f"| {md_clean(j['company'])}{tag} | {md_clean(j['title'])} | "
+            f"{md_clean(j['location'])} | {when} | [Apply]({md_link(j['url'])}) |")
+
+
 def write_readme(jobs, new_keys):
     try:
         from zoneinfo import ZoneInfo
@@ -646,7 +686,9 @@ def write_readme(jobs, new_keys):
         owner, name = repo.split("/", 1)
         page = f"https://{owner}.github.io/{name}/"
 
-    rows = sorted(jobs, key=lambda j: j["posted"] or 0, reverse=True)[:README_MAX_ROWS]
+    jobs = sorted(jobs, key=lambda j: j["posted"] or 0, reverse=True)
+    rows = [j for j in jobs if j["confirmed"]][:README_MAX_ROWS]
+    unsure = [j for j in jobs if not j["confirmed"]][:README_MAX_ROWS]
     lines = [
         "# Jobwatch",
         "",
@@ -658,27 +700,27 @@ def write_readme(jobs, new_keys):
     if page:
         lines += [f"**Live board with search and filters: {page}**", ""]
     lines += [
-        f"**{len(rows)} open matches** (times are Eastern). A New tag means it appeared in the latest check. "
-        "Unconfirmed means the employer's own posting date could not be read, so the time is "
-        "when the job was listed on Simplify or Adzuna and the job may be older.",
+        f"**{len(rows)} open matches** (times are Eastern). A New tag means it appeared in the latest check.",
         "",
         "| Company | Role | Location | Posted | Apply |",
         "| --- | --- | --- | --- | --- |",
     ]
-    for j in rows:
-        if j["posted"]:
-            when = datetime.fromtimestamp(j["posted"], tz).strftime("%b %d, %I:%M %p").replace(" 0", " ")
-        else:
-            when = "date unknown"
-        if j["posted"] and not j["confirmed"]:
-            when += " (unconfirmed)"
-        tag = " 🆕" if j["key"] in new_keys else ""
-        lines.append(
-            f"| {md_clean(j['company'])}{tag} | {md_clean(j['title'])} | "
-            f"{md_clean(j['location'])} | {when} | [Apply]({md_link(j['url'])}) |"
-        )
+    lines += [readme_row(j, tz, new_keys) for j in rows]
     if not rows:
         lines.append("| No matches right now | | | | |")
+    if unsure:
+        lines += [
+            "",
+            f"<details><summary><b>Date not confirmed ({len(unsure)})</b></summary>",
+            "",
+            "The employer's own posting date could not be read. The time is when Simplify or "
+            "Adzuna listed the job, so these may be much older.",
+            "",
+            "| Company | Role | Location | Listed | Apply |",
+            "| --- | --- | --- | --- | --- |",
+        ]
+        lines += [readme_row(j, tz, new_keys) for j in unsure]
+        lines += ["", "</details>"]
     lines += ["", "Built from the public Simplify internship and new grad lists, filtered with Boolean alerts.", ""]
     Path("README.md").write_text("\n".join(lines), encoding="utf-8")
 
@@ -745,6 +787,7 @@ PAGE_TEMPLATE = """<!doctype html>
   <input id="q" placeholder="Search company, title, or place">
   <select id="kind"><option value="">All alerts</option></select>
   <label style="align-self:center"><input type="checkbox" id="hide" style="min-width:0"> hide applied</label>
+  <label style="align-self:center"><input type="checkbox" id="unsure" style="min-width:0"> <span id="unsureText"></span></label>
 </div>
 <div id="list"></div>
 <script>
@@ -768,7 +811,11 @@ function draw() {
   const q = $("q").value.toLowerCase(), kind = $("kind").value, hide = $("hide").checked;
   const list = $("list"); list.textContent = "";
   let shown = 0;
-  JOBS.forEach(j => {
+  // Checked in the browser too, because the page can be hours old.
+  const live = JOBS.filter(j => !j.p || Date.now() - j.p < __HOURS__ * 3600000);
+  const sure = live.filter(j => j.v), pool = $("unsure").checked ? live : sure;
+  $("unsureText").textContent = "show date not confirmed (" + (live.length - sure.length) + ")";
+  pool.forEach(j => {
     const text = (j.c + " " + j.t + " " + j.l).toLowerCase();
     if (q && !text.includes(q)) return;
     if (kind && !j.a.includes(kind)) return;
@@ -801,9 +848,9 @@ function draw() {
     row.append(left, ap, meta); list.append(row);
   });
   if (!shown) { const e = document.createElement("div"); e.className = "empty"; e.textContent = "Nothing matches right now."; list.append(e); }
-  $("sub").textContent = shown + " of " + JOBS.length + " matches from the last " + __HOURS__ + " hours. Page built " + new Date(BUILT).toLocaleTimeString() + ".";
+  $("sub").textContent = shown + " of " + pool.length + " matches from the last " + __HOURS__ + " hours. Page built " + new Date(BUILT).toLocaleTimeString() + ".";
 }
-["q", "kind", "hide"].forEach(id => $(id).addEventListener("input", draw));
+["q", "kind", "hide", "unsure"].forEach(id => $(id).addEventListener("input", draw));
 draw();
 </script></body></html>
 """
@@ -878,14 +925,17 @@ def main():
     check_employer_dates(fresh)
     fresh = [j for j in fresh if is_fresh(j)]
 
-    # Job board page: everything fresh, not only the new ones.
-    new_jobs = [j for j in fresh if j["key"] not in seen]
+    # Job board page: everything fresh, not only the new ones. Alerts are only
+    # for confirmed jobs; the rest go in a separate "date not confirmed" list.
+    new_jobs = [j for j in fresh if j["confirmed"] and j["key"] not in seen]
     new_jobs.sort(key=lambda j: j["posted"] or 0, reverse=True)
     new_keys = {j["key"] for j in new_jobs}
     write_page(fresh, new_keys)
     write_readme(fresh, new_keys)
 
-    seen.update(j["key"] for j in matched)
+    # Leave unconfirmed jobs out, so they still alert if a later check confirms them.
+    unconfirmed = {j["key"] for j in fresh if not j["confirmed"]}
+    seen.update(j["key"] for j in matched if j["key"] not in unconfirmed)
     SEEN_FILE.write_text(json.dumps(sorted(seen)))
 
     if not new_jobs:
@@ -898,7 +948,7 @@ def main():
         age = ""
         if j["posted"]:
             h = (time.time() - j["posted"]) / 3600
-            age = f"{h:.0f}h ago" + ("" if j["confirmed"] else " (unconfirmed)")
+            age = f"{h:.0f}h ago"
         else:
             age = "date unknown"
         print(f"{j['company']} | {j['title']}")
