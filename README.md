@@ -8,10 +8,10 @@ My private job board. A script checks for new internships and new grad roles abo
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| CLEAR 🆕 | Conversational AI & Member Experience Intern | NYC | Dec 26, 9:17 PM | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507036) |
 | Huntington Ingalls Industries | Software Engineer Intern | Columbia, MD | Dec 26, 6:02 AM | [Apply](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-%28Multiple-Levels%29-30069-Mary/1425423000/?ats=successfactors) |
 | Huntington Ingalls Industries | Software Engineer Intern | Crane, IN | Dec 26, 6:02 AM | [Apply](https://jobs.hii-tsd.com/job/Crane,-IN-Software-Engineer,-Intern-Summer-2027-30942-Indi/1445119200/?ats=successfactors) |
 | Huntington Ingalls Industries | Software Engineer | Pocasset, Bourne, MA | Dec 26, 6:02 AM | [Apply](https://jobs.hii-tsd.com/job/Pocasset,-MA-Software-Engineer-30476-Mass/1435413100/?ats=successfactors) |
-| MIT Lincoln Laboratory | Summer Research Program Intern - Homeland Sensors and Analytics Group | Lexington, MA | Dec 26, 3:00 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-%28Group-45%29-MA-02420/1444705100/?ats=successfactors) |
 
 <details><summary><b>Date not confirmed (32)</b></summary>
 
