@@ -13,12 +13,16 @@ My private job board. A script checks for new internships and new grad roles abo
 | Huntington Ingalls Industries | Software Engineer | Pocasset, Bourne, MA | Dec 26, 6:02 AM | [Apply](https://jobs.hii-tsd.com/job/Pocasset,-MA-Software-Engineer-30476-Mass/1435413100/?ats=successfactors) |
 | MIT Lincoln Laboratory | Summer Research Program Intern - Homeland Sensors and Analytics Group | Lexington, MA | Dec 26, 3:00 AM | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-%28Group-45%29-MA-02420/1444705100/?ats=successfactors) |
 
-<details><summary><b>Date not confirmed (28)</b></summary>
+<details><summary><b>Date not confirmed (32)</b></summary>
 
 The employer's own posting date could not be read. The time is when Simplify or Adzuna listed the job, so these may be much older.
 
 | Company | Role | Location | Listed | Apply |
 | --- | --- | --- | --- | --- |
+| OpenBots | Junior AI Engineer | Sunrise, FL | Dec 26, 7:15 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
+| BOOST LLC | Software Developer | Maryland | Dec 26, 7:09 PM | [Apply](https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply) |
+| Mobility Ideal Health | Software Engineer 1 | Edison, NJ | Dec 26, 6:58 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073) |
+| Brewer Science | Data Scientist 1, 2, Or 3 | Rolla, MO | Dec 26, 6:03 PM | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7) |
 | TetraMem | Software Engineer 1 - Compiler & Runtime | San Jose, CA | Dec 26, 11:14 AM | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
 | Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO | Dec 26, 11:03 AM | [Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) |
 | Henkel | Pricing and Analytics Intern | Rocky Hill, CT | Dec 26, 10:56 AM | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel) |
