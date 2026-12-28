@@ -311,12 +311,16 @@
 "checked": 1798360828,
 "date": null
 },
+"https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200": {
+"checked": 1798438299,
+"date": null
+},
 "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200": {
-"checked": 1798416104,
+"checked": 1798438299,
 "date": null
 },
 "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700": {
-"checked": 1798416104,
+"checked": 1798438299,
 "date": null
 },
 "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206": {
@@ -325,6 +329,10 @@
 },
 "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300": {
 "checked": 1798310187,
+"date": null
+},
+"https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500": {
+"checked": 1798438299,
 "date": null
 },
 "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001243467900": {
@@ -431,6 +439,10 @@
 "checked": 1798386254,
 "date": null
 },
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38": {
+"checked": 1798438299,
+"date": 1797660960.0
+},
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1": {
 "checked": 1798416104,
 "date": 1790970900.0
@@ -450,6 +462,18 @@
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206740623670_1&requisitionId=9206740623670_1": {
 "checked": 1798310187,
 "date": 1786401240.0
+},
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1": {
+"checked": 1798438299,
+"date": 1797624120.0
+},
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1": {
+"checked": 1798438299,
+"date": 1797624120.0
+},
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1": {
+"checked": 1798438299,
+"date": 1797624000.0
 },
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60": {
 "checked": 1798310187,
