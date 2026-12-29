@@ -1,4 +1,8 @@
 {
+"http://codal.jobs/?gh_jid=5520773008": {
+"checked": 1798505815,
+"date": null
+},
 "https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply": {
 "checked": 1798386254,
 "date": null
@@ -27,6 +31,10 @@
 "checked": 1798310187,
 "date": 1798077600.0
 },
+"https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors": {
+"checked": 1798505815,
+"date": null
+},
 "https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors": {
 "checked": 1798310187,
 "date": 1798012800.0
@@ -52,8 +60,20 @@
 "date": 1797321600.0
 },
 "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303": {
-"checked": 1798477048,
+"checked": 1798505815,
 "date": null
+},
+"https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1798070400.0
+},
+"https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1796889600.0
+},
+"https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1797897600.0
 },
 "https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors": {
 "checked": 1798310187,
@@ -107,6 +127,10 @@
 "checked": 1798310187,
 "date": 1797552000.0
 },
+"https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1797638400.0
+},
 "https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors": {
 "checked": 1798310187,
 "date": 1796342400.0
@@ -151,6 +175,14 @@
 "checked": 1798360828,
 "date": null
 },
+"https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1798358400.0
+},
+"https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1797753600.0
+},
 "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel": {
 "checked": 1798386254,
 "date": null
@@ -178,6 +210,10 @@
 "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors": {
 "checked": 1798360828,
 "date": null
+},
+"https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1797840000.0
 },
 "https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors": {
 "checked": 1798310187,
@@ -207,6 +243,14 @@
 "checked": 1798310187,
 "date": 1796274000.0
 },
+"https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false": {
+"checked": 1798505815,
+"date": 1797570000.0
+},
+"https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1796256000.0
+},
 "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors": {
 "checked": 1798310187,
 "date": 1797732000.0
@@ -215,9 +259,17 @@
 "checked": 1798310187,
 "date": 1797386400.0
 },
+"https://jobs.smartrecruiters.com/WellmarkInc/744000169171599": {
+"checked": 1798505815,
+"date": 1798491393.204
+},
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors": {
 "checked": 1798310187,
 "date": 1796457600.0
+},
+"https://kdrp.eightfold.ai/careers/job/1305714951841": {
+"checked": 1798505815,
+"date": 1791579120.0
 },
 "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde": {
 "checked": 1798386254,
@@ -319,6 +371,18 @@
 "checked": 1798360828,
 "date": null
 },
+"https://maximus.avature.net/careers/Job-Description/45786": {
+"checked": 1798505815,
+"date": 1798520400.0
+},
+"https://mtsi-va.eightfold.ai/careers/job/1133916401127": {
+"checked": 1798505815,
+"date": 1792419242.0
+},
+"https://mtsi-va.eightfold.ai/careers/job/1133916568075": {
+"checked": 1798505815,
+"date": 1793813197.0
+},
 "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200": {
 "checked": 1798477048,
 "date": null
@@ -359,6 +423,10 @@
 "checked": 1798310187,
 "date": null
 },
+"https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors": {
+"checked": 1798505815,
+"date": 1797753600.0
+},
 "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4": {
 "checked": 1798324878,
 "date": 1796651777.054
@@ -366,6 +434,10 @@
 "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627": {
 "checked": 1798310187,
 "date": 1797614014.995
+},
+"https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312": {
+"checked": 1798505815,
+"date": 1798484480.014
 },
 "https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=27a95c75-d839-4734-810d-dae09bbb8237": {
 "checked": 1798310187,
@@ -389,6 +461,10 @@
 },
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67e50c172017e7373b0a509cd&id=8a78839ea2397fdc01a28b0eb5316c8b": {
 "checked": 1798360828,
+"date": null
+},
+"https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f": {
+"checked": 1798505815,
 "date": null
 },
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981": {
@@ -437,6 +513,26 @@
 },
 "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application?c=seacorp": {
 "checked": 1798360828,
+"date": null
+},
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774": {
+"checked": 1798505815,
+"date": null
+},
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841": {
+"checked": 1798505815,
+"date": null
+},
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854": {
+"checked": 1798505815,
+"date": null
+},
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762": {
+"checked": 1798505815,
+"date": null
+},
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765": {
+"checked": 1798505815,
 "date": null
 },
 "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598": {
