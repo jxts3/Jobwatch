@@ -12,7 +12,7 @@
 "date": null
 },
 "https://apply.workable.com/altrenai/j/AC536E5EE2/apply": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge": {
@@ -20,7 +20,7 @@
 "date": null
 },
 "https://bitdeer.breezy.hr/p/ed6314823d0c/apply": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://boards.greenhouse.io/spacex/jobs/9001001002": {
@@ -212,12 +212,20 @@
 "date": null
 },
 "https://jackhenry.avature.net/careers/JobDetail/17712": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://job-boards.greenhouse.io/clear/jobs/8507036": {
 "checked": 1798360828,
 "date": 1798337873.0
+},
+"https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009": {
+"checked": 1798582921,
+"date": 1798570962.0
+},
+"https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true": {
+"checked": 1798582921,
+"date": 1798568307.203
 },
 "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true": {
 "checked": 1798477048,
@@ -229,6 +237,14 @@
 },
 "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors": {
 "checked": 1798360828,
+"date": null
+},
+"https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073": {
+"checked": 1798582921,
+"date": null
+},
+"https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085": {
+"checked": 1798582921,
 "date": null
 },
 "https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors": {
@@ -443,6 +459,10 @@
 "checked": 1798360828,
 "date": null
 },
+"https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027": {
+"checked": 1798582921,
+"date": null
+},
 "https://planetiq.breezy.hr/p/5df2cc644ea5/apply": {
 "checked": 1798310187,
 "date": null
@@ -450,6 +470,10 @@
 "https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply": {
 "checked": 1798310187,
 "date": null
+},
+"https://qualcomm.eightfold.ai/careers/job/446723037891": {
+"checked": 1798582921,
+"date": 1798606800.0
 },
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504": {
 "checked": 1798310187,
@@ -516,7 +540,11 @@
 "date": null
 },
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f": {
-"checked": 1798561794,
+"checked": 1798582921,
+"date": null
+},
+"https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59": {
+"checked": 1798582921,
 "date": null
 },
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454": {
@@ -556,87 +584,87 @@
 "date": 1793887092.927
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5221148": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5223369": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236870": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239122": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306693": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307227": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598": {
@@ -752,7 +780,7 @@
 "date": 1797503040.0
 },
 "https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E": {
-"checked": 1798561794,
+"checked": 1798582921,
 "date": null
 },
 "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564": {
