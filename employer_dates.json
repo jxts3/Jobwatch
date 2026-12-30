@@ -24,7 +24,7 @@
 "date": null
 },
 "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2": {
-"checked": 1798653324,
+"checked": 1798673065,
 "date": null
 },
 "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe": {
@@ -32,11 +32,11 @@
 "date": null
 },
 "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16": {
-"checked": 1798653324,
+"checked": 1798673065,
 "date": null
 },
 "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c": {
-"checked": 1798653324,
+"checked": 1798673065,
 "date": null
 },
 "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge": {
@@ -248,7 +248,15 @@
 "date": 1797753600.0
 },
 "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5": {
-"checked": 1798653324,
+"checked": 1798673065,
+"date": 1798641959.196
+},
+"https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359": {
+"checked": 1798673065,
+"date": null
+},
+"https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354": {
+"checked": 1798673065,
 "date": null
 },
 "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel": {
@@ -265,6 +273,10 @@
 },
 "https://jackhenry.avature.net/careers/JobDetail/17712": {
 "checked": 1798626410,
+"date": null
+},
+"https://jbh.bamboohr.com/careers/265/": {
+"checked": 1798673065,
 "date": null
 },
 "https://job-boards.greenhouse.io/clear/jobs/8507036": {
@@ -375,6 +387,10 @@
 "checked": 1798505815,
 "date": 1791579120.0
 },
+"https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591": {
+"checked": 1798673065,
+"date": 1798693200.0
+},
 "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde": {
 "checked": 1798386254,
 "date": null
@@ -479,6 +495,10 @@
 "checked": 1798505815,
 "date": 1798520400.0
 },
+"https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102": {
+"checked": 1798673065,
+"date": null
+},
 "https://mtsi-va.eightfold.ai/careers/job/1133916401127": {
 "checked": 1798505815,
 "date": 1792419242.0
@@ -525,6 +545,10 @@
 },
 "https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply": {
 "checked": 1798310187,
+"date": null
+},
+"https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280": {
+"checked": 1798673065,
 "date": null
 },
 "https://qualcomm.eightfold.ai/careers/job/446723037891": {
@@ -724,7 +748,7 @@
 "date": null
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891": {
-"checked": 1798653324,
+"checked": 1798673065,
 "date": null
 },
 "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598": {
@@ -733,6 +757,14 @@
 },
 "https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply": {
 "checked": 1798386254,
+"date": null
+},
+"https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495": {
+"checked": 1798673065,
+"date": 1798693200.0
+},
+"https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2": {
+"checked": 1798673065,
 "date": null
 },
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38": {
