@@ -16,15 +16,27 @@
 "date": null
 },
 "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1": {
-"checked": 1798626410,
+"checked": 1798653324,
 "date": null
 },
 "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706": {
-"checked": 1798626410,
+"checked": 1798653324,
+"date": null
+},
+"https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2": {
+"checked": 1798653324,
 "date": null
 },
 "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe": {
-"checked": 1798626410,
+"checked": 1798653324,
+"date": null
+},
+"https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16": {
+"checked": 1798653324,
+"date": null
+},
+"https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c": {
+"checked": 1798653324,
 "date": null
 },
 "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge": {
@@ -92,7 +104,7 @@
 "date": 1797321600.0
 },
 "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114": {
-"checked": 1798626410,
+"checked": 1798653324,
 "date": null
 },
 "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303": {
@@ -195,6 +207,22 @@
 "checked": 1798310187,
 "date": 1796136127.0
 },
+"https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384": {
+"checked": 1798653324,
+"date": 1798606800.0
+},
+"https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390": {
+"checked": 1798653324,
+"date": 1798606800.0
+},
+"https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396": {
+"checked": 1798653324,
+"date": 1798606800.0
+},
+"https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402": {
+"checked": 1798653324,
+"date": 1798606800.0
+},
 "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291": {
 "checked": 1798310187,
 "date": 1793911838.0
@@ -218,6 +246,10 @@
 "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors": {
 "checked": 1798505815,
 "date": 1797753600.0
+},
+"https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5": {
+"checked": 1798653324,
+"date": null
 },
 "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel": {
 "checked": 1798386254,
@@ -568,7 +600,7 @@
 "date": null
 },
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59": {
-"checked": 1798626410,
+"checked": 1798653324,
 "date": null
 },
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454": {
@@ -689,6 +721,10 @@
 },
 "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765": {
 "checked": 1798582921,
+"date": null
+},
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891": {
+"checked": 1798653324,
 "date": null
 },
 "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598": {
