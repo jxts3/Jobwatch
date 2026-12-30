@@ -15,9 +15,25 @@
 "checked": 1798582921,
 "date": null
 },
+"https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1": {
+"checked": 1798599329,
+"date": null
+},
+"https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706": {
+"checked": 1798599329,
+"date": null
+},
+"https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe": {
+"checked": 1798599329,
+"date": null
+},
 "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge": {
 "checked": 1798360828,
 "date": null
+},
+"https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT": {
+"checked": 1798599329,
+"date": 1798606800.0
 },
 "https://bitdeer.breezy.hr/p/ed6314823d0c/apply": {
 "checked": 1798582921,
@@ -74,6 +90,10 @@
 "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors": {
 "checked": 1798310187,
 "date": 1797321600.0
+},
+"https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114": {
+"checked": 1798599329,
+"date": null
 },
 "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303": {
 "checked": 1798531423,
@@ -212,7 +232,7 @@
 "date": null
 },
 "https://jackhenry.avature.net/careers/JobDetail/17712": {
-"checked": 1798582921,
+"checked": 1798599329,
 "date": null
 },
 "https://job-boards.greenhouse.io/clear/jobs/8507036": {
@@ -240,11 +260,11 @@
 "date": null
 },
 "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073": {
-"checked": 1798582921,
+"checked": 1798599329,
 "date": null
 },
 "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085": {
-"checked": 1798582921,
+"checked": 1798599329,
 "date": null
 },
 "https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors": {
@@ -314,6 +334,10 @@
 "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors": {
 "checked": 1798310187,
 "date": 1796457600.0
+},
+"https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors": {
+"checked": 1798599329,
+"date": 1795219200.0
 },
 "https://kdrp.eightfold.ai/careers/job/1305714951841": {
 "checked": 1798505815,
@@ -544,7 +568,7 @@
 "date": null
 },
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59": {
-"checked": 1798582921,
+"checked": 1798599329,
 "date": null
 },
 "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454": {
@@ -746,6 +770,10 @@
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23": {
 "checked": 1798310187,
 "date": 1797288000.0
+},
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8f429b49-bae5-4749-b26e-36df29852d8d&jobId=9205262190310_37&requisitionId=9205262190310_37": {
+"checked": 1798599329,
+"date": 1798597380.0
 },
 "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1": {
 "checked": 1798310187,
