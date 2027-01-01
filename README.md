@@ -4,14 +4,15 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**2 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**3 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
-| Fortinet 🆕 | Early Careers: Applied AI Engineer | Sunnyvale, CA | Dec 31, 4:39 PM | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587) |
+| Fortinet | Early Careers: Applied AI Engineer | Sunnyvale, CA | Dec 31, 4:39 PM | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587) |
+| Medical Mutual of Ohio 🆕 | Software Developer 1 | Brooklyn, OH | Dec 31, 3:32 PM | [Apply](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42) |
 | Red Hawk Technologies | Entry Level AI Engineer | Cincinnati, OH | Dec 31, 11:00 AM | [Apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) |
 
-<details><summary><b>Date not confirmed (4)</b></summary>
+<details><summary><b>Date not confirmed (2)</b></summary>
 
 The employer's own posting date could not be read. The time is when Simplify or Adzuna listed the job, so these may be much older.
 
@@ -19,8 +20,6 @@ The employer's own posting date could not be read. The time is when Simplify or 
 | --- | --- | --- | --- | --- |
 | HMSA | Associate AI Engineer | Honolulu, HI | Dec 31, 6:10 PM | [Apply](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006) |
 | CNH Industrial | Firmware Software Intern | Oak Brook, IL | Dec 31, 11:17 AM | [Apply](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) |
-| Shamrock Trading | Analytics Engineer Intern | Overland Park, KS | Dec 31, 2:00 AM | [Apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
-| Nuro | Embedded Software Engineer Intern | Mountain View, CA | Dec 30, 8:01 PM | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) |
 
 </details>
 
