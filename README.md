@@ -4,15 +4,13 @@ My private job board. A script checks for new internships and new grad roles abo
 
 **Live board with search and filters: https://jxts3.github.io/Jobwatch/**
 
-**5 open matches** (times are Eastern). A New tag means it appeared in the latest check.
+**3 open matches** (times are Eastern). A New tag means it appeared in the latest check.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
 | Apogee Research | Embedded Software Engineer | Arlington County, Arlington, VA | Jan 1, 7:01 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&jobId=9201233103824_1&requisitionId=9201233103824_1) |
 | ASTM International | Additive Manufacturing Materials Data Intern | West Conshohocken, PA; United States | Jan 1, 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
 | ASTM International | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA; United States | Jan 1, 5:54 AM | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
-| Flexi Software 🆕 | Junior Full-Stack Software Engineer | Atlanta, GA | Jan 1, 12:00 AM | [Apply](https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer) |
-| The Church of Jesus Christ of Latter-day Saints | Software Engineer Technical Intern | Riverton, UT; Lehi, UT | Dec 31, 11:08 PM | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) |
 
 <details><summary><b>Date not confirmed (3)</b></summary>
 
